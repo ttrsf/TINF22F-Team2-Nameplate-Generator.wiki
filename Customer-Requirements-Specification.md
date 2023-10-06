@@ -37,11 +37,11 @@
 
 ## 1 Introduction <a name="intro"></a>
 
-The objective of this document is to provide a detailed overview of the product by outlining guidelines and specifications. Thus, setting the foundation of the project and creating an agreement for all the stakeholders involved. Furthermore, it should operate as a bridge between product management development. Therefore, helping the technical team to design and develop the software. 
+The objective of this document is to provide a detailed overview of the product by outlining guidelines and requirements. Thus, setting the foundation of the project and creating a baseline of requirements for everyone involved in the project. Furthermore, it should specify the requirements for this software from a users and customers perspective, enabling the developing team to understand the idea and vision behind the product and are able to transform them into specific requirements for the final product.
 
 ## 2 Scope <a name="scope"></a>
 
-The main objective of this project is to create a nameplate generator for an Asset Administration Shell, also known as “AAS”. Furthermore, a user-friendly front-end application shall be designed and implemented utilizing React. This includes a home page where the user can enter a server address. After selecting the server, the user shall be directed to a user interface (UI) listing all the components available on the server. Additionally, the interface shall display the data regarding the asset chosen by the user in an organized and clear structure. Both search functions contain autocomplete. The interface allows the communication between any AAS server through REST-API as well as the ability to generate QR codes according to the DIN standard. Additionally, there shall be an option to download the data in SVG or PNG format. The application shall be tested to ensure compatibility with a diverse AAS server infrastructure.
+The main objective of this project is to create a nameplate generator for an Asset Administration Shell, also known as “AAS”. It shall be developed as a server application providing a machine readable Interface. Data input will be in the form of a well known format and should not need additional training for users of the product to understand the format. For the interface with the application, documentation for the applications interface shall be written in a both human and machine readable format. Additional documentation shall be provided in a human readable format, giving more detail on using the application.  The application shall be tested to ensure compatibility with a diverse AAS server infrastructure.
 The purpose of creating digital nameplates is to make nameplates environment-friendly due to a paper free solution. Moreover, it provides access to customers everywhere since it is not physically bound to a specific place. Not to mention the virtually unlimited space that can be used to display the information in more detail in reference to multiple assets. Furthermore, the information is dynamic. Thus, it can easily be changed and modified if necessary. 
 The nameplate generator is for customers that not only want to generate and print the type plates but also use it as a modern solution to provide a better service for their company as well as their own customers. It guarantees a simpler information collection process as well as unlimited access from any place. 
 
@@ -49,113 +49,36 @@ The nameplate generator is for customers that not only want to generate and prin
 
 ## 3.1 Product Perspective <a name="pp"></a>
 
-As visible in figure 2.1, the front-end application is a React based project built using HyperText Markup Language (HTML), JavaScript (JS) and Cascading Style Sheets (CSS). It shall be deployed on a server and accessed through the internet with a web browser. 
-The product relies on the AAS, which provides the information about the assets the product is going to display and utilize. This is accomplished with requests using the REST-API. 
-The user’s web browser acts as the execution environment loading the application through Hypertext Transfer Protocol (Secure), also known as HTTP(S), as well as acquiring the data through REST-API from the AAS-Server.
+the application will be a server side application receiving data and rendering a nameplate as defined by the received data. It shall be deployed on a server and accessed through the internet. 
+The product relies on the AAS, which provides the information about the assets the product is going to display and utilize. The application shall be able to receive AAS data directly as input or as a reference and shall extract the needed AAS data from given reference.
 
-![image](https://user-images.githubusercontent.com/96543571/200067955-e98e19cf-fb89-4739-b3d5-405ca32a5257.png)
+## 3.2 Interfaces <a name="api"></a>
 
-*Figure 2.1:  Client Model Deployment Diagram*
-
-
-## 3.1.1 User Interfaces <a name="ui"></a>
-
-A graphical user interface (GUI) consisting of a home, table and detail page need to be designed and created. It shall be coherent, e.g., using terminology effortlessly understood by the intended users or rather the target group as well as consisting of a dynamic design meaning it shall adapt to different screen sizes, e.g. smart phone and laptop. Users shall be able to search for a server or a certain product in 30 sec-onds. The user shall easily recognize sections of the GUI with the assistance of vis-ual cues such as arrows, bold fonts and highlighting.
-The interface has to be consistent, e.g., the buttons and formulations have to be the same throughout the pages. Additionally, the interface shall be compatible to multiple browsers, e.g., Chrome, Firefox and Edge.
-
-## 3.1.2 Hardware Interface <a name="hi"></a>
-
-Since the application runs using the internet, it requires the aptitude to connect to it. Additionally, it shall support most devices by running on smart phone as well as computers. 
-
-## 3.1.3 Software Interfaces <a name="si"></a>
-
-The system shall use React v18.2.0 and request the data using HTML5 fetch API. The single page front-end application shall be built using HTML, JS and CSS. Source and destination format of data include JSON. 
-
-## 3.1.4 Communication Interface <a name="ui"></a>
-
-The communication architecture abides the client-server model thus employing a REST-compliant web service. The system shall use the HTTP(S) for communication over the internet. 
+The applications interface shall be language independent and shall use widely adopted format. It should provide the user with a structured interface to specify nameplate layout and AAS data. The application shall be able to handle AAS data directly and through a reference to a external data source. It shall load externally referenced AAS data on its own and use it for rendering the nameplate generator.
 
 ## 4 Use Cases <a name="uc"></a>
 
-![image](https://user-images.githubusercontent.com/96543571/200068057-8197c1f3-19bc-4168-bc34-d72ba7f50422.png)
-
-*Figure 4.1: Use Case diagram*
-
-## 4.1 UC01 Select a Server <a name="UC01"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068109-7ebb4458-7f87-4728-b17c-935ce8e44a9f.png)
-
-*Figure 4.2: Select a server flow chart*
+## 4.1 UC01: render nameplate with AAS data
 
 |Use Case ID|UC01|
 |----------------|-----------------------------|
-|Description|The user gains access to a server by entering the server address into the search bar. When clicking on the search bar a suggestion lists opens and shows the most visited servers.|
+|Description|The user wants a rendered nameplate for given AAS data. The user sends the data to the applications interface and receives a rendered nameplate|
 |Involved roles|User, AAS-Server|
-|System boundary|AAS-Server, web browser|
-|Precondition|The user knows the server address and the server must exist as well as being available. |
-|Postcondition on success|The interface visualizes a table filled with all the components that the server contains.|
-|Triggering event|The user opens the website and wants to view the components of a specific server.|
+|System boundary|AAS-Server|
+|Precondition|The server address is known. The user has prepared input data including AAS data and nameplate layout|
+|Postcondition on success|The application renders the nameplate according to the input data and returns it to the user|
+|Triggering event|the user calls the applications interface specific to rendering a nameplate with given AAS data|
 
-
-## 4.2 UC02 Browse the Server <a name="UC02"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068180-7610ef08-edc9-4de4-9065-a437784555fb.png)
-
-*Figure 4.3: Browse the server flow chart*
+## 4.2 UC02: render nameplate with reference to AAS data
 
 |Use Case ID|UC02|
 |----------------|-----------------------------|
-|Description|Acquire the information of an asset by searching for the product name in the component table directly or with the search bar.|
-|Involved roles|User, AAS-Server|
-|System boundary|AAS-Server, web browser|
-|Precondition|The user knows the name of the product and is on the right server containing that specific product. |
-|Postcondition on success|The table displays the product names of the assets that match the search key.|
-|Triggering event|The user wants to find a certain product.|
-
-## 4.3 UC03 Select and view an asset <a name="UC03"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068251-249d2518-4b40-4113-8318-957569d62dc4.png)
-
-*Figure 4.4: Select and view an asset flow chart*
-
-|Use Case ID|UC03|
-|----------------|-----------------------------|
-|Description|It describes the selection of an asset and displaying the data regarding it.|
-|Involved roles|User, AAS-Server|
-|System boundary|AAS-Server, web browser|
-|Precondition|The user is on the right server containing that specific product. Additionally, if there are multiple assets with the same name, the user knows which one they are searching for.|
-|Postcondition on success|The user is lead to a page displaying the data regarding the chosen asset.|
-|Triggering event|The user wants to view the data of a selected product. |
-
-## 4.4 UC04 Download in SVG format <a name="UC05"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068452-227543af-c3e1-489f-8646-3764a75d590f.png)
-
-*Figure 4.5: Download in SVG format flow chart*
-
-|Use Case ID|UC04|
-|----------------|-----------------------------|
-|Description|The nameplate shall be downloaded in SVG format.|
-|Involved roles|User, User’s device|
-|System boundary|Web browser|
-|Precondition|The user’s device has enough space to store the file.|
-|Postcondition on success|A SVG version of the nameplate is on the user’s device.|
-|Triggering event|The user wants to download the nameplate in a SVG format. |
-
-## 4.5 UC05 Download in PNG format <a name="UC06"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068540-fe4e3c5c-ef26-4c0f-8fa3-02e130212cb2.png)
-
-*Figure 4.6: Download in PNG format flow chart*
-
-|Use Case ID|UC05|
-|----------------|-----------------------------|
-|Description|The nameplate shall be downloaded in PNG format.|
-|Involved roles|User, User’s device|
-|System boundary|Web browser|
-|Precondition|The user’s device has enough space to store the file.|
-|Postcondition on success|A PNG version of the nameplate is on the user’s device.|
-|Triggering event|The user wants to download the nameplate in a PNG format.|
+|Description|The user wants a rendered nameplate for a given reference to AAS data. The user sends the layout data for the nameplate and a reference to the AAS data to the application interface and receives a rendered nameplate|
+|Involved roles|User, AAS-Server, external AAS storage|
+|System boundary|AAS-Server, external AAS storage|
+|Precondition|the user has defined the nameplate layout n the format needed bey the application and has a reference to the AAS data|
+|Postcondition on success|The application loads the AAS data from the reference and renders the nameplate according to the input data and the referenced AAS data|
+|Triggering event|the user calls the applications interface specific to rendering a nameplate with referencing AAS data|
 
 ## 5 System Requirements <a name="sr"></a>
 
