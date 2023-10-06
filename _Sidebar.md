@@ -1,13 +1,13 @@
 ### Table of contents
-* [Home](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki)
+* [Home](/wiki)
 * Software Specification
-    * [Software Requirements Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/Software-Requirements-Specification)
-    * [Software Architecture Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/Software-Architecture-Specification)
+    * [Software Requirements Specification](/wiki/Software-Requirements-Specification)
+    * [Software Architecture Specification](/wiki/Software-Architecture-Specification)
 * Module Documentation
-    * [MOD01 Web Interface](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD01-Web-Interface)
-    * [MOD02 Data Acquisition](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD02-Data-Acquisition)
-    * [MOD03 Nameplate Generation](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD03-Nameplate-Generation)
+    * [MOD01 Web Interface](/wiki/MOD01-Web-Interface)
+    * [MOD02 Data Acquisition](/wiki/MOD02-Data-Acquisition)
+    * [MOD03 Nameplate Generation](/wiki/MOD03-Nameplate-Generation)
 * System Testing
-    * [System Test Plan](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Test-Plan)
-    * [System Test Report](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Test-Report)
-* [User Manual](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual)
+    * [System Test Plan](/wiki/System-Test-Plan)
+    * [System Test Report](/wiki/System-Test-Report)
+* [User Manual](/wiki/User-Manual)
