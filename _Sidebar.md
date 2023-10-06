@@ -1,5 +1,5 @@
 ### Table of contents
-* [Home](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki)
+* [Home](wiki)
 * Software Specification
     * [Software Requirements Specification](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/Software-Requirements-Specification)
     * [Software Architecture Specification](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/Software-Architecture-Specification)
