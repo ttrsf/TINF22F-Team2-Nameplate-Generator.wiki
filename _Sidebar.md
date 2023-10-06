@@ -1,5 +1,5 @@
 ### Table of contents
-* [Home]()
+* [Home](wiki)
 * Software Specification
     * [Software Requirements Specification](Software-Requirements-Specification)
     * [Software Architecture Specification](Software-Architecture-Specification)
