@@ -1,13 +1,13 @@
 ### Table of contents
-* [Home](wiki)
+* [Home]()
 * Software Specification
-    * [Software Requirements Specification](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/Software-Requirements-Specification)
-    * [Software Architecture Specification](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/Software-Architecture-Specification)
+    * [Software Requirements Specification](Software-Requirements-Specification)
+    * [Software Architecture Specification](Software-Architecture-Specification)
 * Module Documentation
-    * [MOD01 Web Interface](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/MOD01-Web-Interface)
-    * [MOD02 Data Acquisition](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/MOD02-Data-Acquisition)
-    * [MOD03 Nameplate Generation](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/MOD03-Nameplate-Generation)
+    * [MOD01 Web Interface](MOD01-Web-Interface)
+    * [MOD02 Data Acquisition](MOD02-Data-Acquisition)
+    * [MOD03 Nameplate Generation](MOD03-Nameplate-Generation)
 * System Testing
-    * [System Test Plan](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/System-Test-Plan)
-    * [System Test Report](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/System-Test-Report)
-* [User Manual](/TTRSF/TINF22F-Team2-Nameplate-Generator/wiki/User-Manual)
+    * [System Test Plan](System-Test-Plan)
+    * [System Test Report](System-Test-Report)
+* [User Manual](User-Manual)
