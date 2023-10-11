@@ -1,5 +1,6 @@
 ### Table of contents
 * [Home](../wiki)
+* [Customer Requirements Specification](Customer-Requirements-Specification)
 * Software Specification
     * [Software Requirements Specification](Software-Requirements-Specification)
     * [Software Architecture Specification](Software-Architecture-Specification)
