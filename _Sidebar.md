@@ -1,8 +1,9 @@
 ### Table of contents
 * [Home](../wiki)
-* [Customer Requirements Specification](Customer-Requirements-Specification)
-* [Software Requirements Specification](Software-Requirements-Specification)
-* Software Specification
+* Specification
+    * [Customer Requirements Specification](Customer-Requirements-Specification)
+    * [Software Requirements Specification](Software-Requirements-Specification)
+* Documentation
     * [Software Architecture Specification](Software-Architecture-Specification)
     * Module Documentation
         * [MOD01 Web Interface](MOD01-Web-Interface)
