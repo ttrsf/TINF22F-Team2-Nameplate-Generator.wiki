@@ -3,6 +3,7 @@
 |Version|Date|Author|Comment|
 |-----|-----------|------------|---------------------|
 |1.0|06.10.2023|Simon Luz|first version|
+|1.1|13.10.2023|Simon Luz|fix difference between toc and headings|
 
 
 ## Table of contents
@@ -22,11 +23,11 @@
         * 5.1.4 [FR.004 Nameplate generator](#fr04)
         * 5.1.5 [FR.005 Error handling](#fr05)
     - 5.2 [Non-functional Requirements](#nfr)
-        * 5.2.1 [DNG.USER.001 User-friendly](#nfr01)
-        * 5.2.2 [DNG.PERF.001 Performance](#nfr02)
-        * 5.2.3 [DNG.REL.001 Reliability](#nfr03)
-        * 5.2.4 [DNG.REL.001 Maintainability](#nfr04)
-        * 5.2.5 [DNG.LIC.001 License](#nfr05)
+        * 5.2.1 [NFR.001 User-friendly](#nfr01)
+        * 5.2.2 [NFR.002 Performance](#nfr02)
+        * 5.2.3 [NFR.003 Reliability](#nfr03)
+        * 5.2.4 [NFR.004 Maintainability](#nfr04)
+        * 5.2.5 [NFR.005 License](#nfr05)
 
 ## 1 Introduction <a name="intro"></a>
 
@@ -137,14 +138,14 @@ the requirements are described with ID and Overview, enabling the developing tea
 |Overview|The application needs to be reliable in terms of containing the right information. |
 |Fit Criterion|The nameplates and QR-codes have to be generated according to the DIN standard. The information must belong to the chosen asset meaning there shall not be a false exchange of data regarding different assets.|
 
-## 5.2.4 NFR.003 Maintainability <a name="nfr04"></a>
+## 5.2.4 NFR.004 Maintainability <a name="nfr04"></a>
 
 |Requirement ID|NFR.003|
 |----------------|-----------------------------|
 |Overview|The application requires a high maintainability.|
 |Fit Criterion|Each team member shall be able to read and understand the code as well as knowing how to make changes. Additionally, developers not belonging to the team shall be able to do so as well after reading the code for five hours. |
 
-## 5.2.5 NFR.004 License <a name="nfr05"></a>
+## 5.2.5 NFR.005 License <a name="nfr05"></a>
 
 |Requirement ID|NFR.004|
 |----------------|-----------------------------|
