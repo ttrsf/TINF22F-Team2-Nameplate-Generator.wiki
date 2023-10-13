@@ -4,18 +4,16 @@
 |-----|-----------|------------|---------------------|
 |1.0|06.10.2023|Simon Luz|first version|
 |1.1|13.10.2023|Simon Luz|fix difference between toc and headings|
+|1.2|13.10.2023|Simon Luz|review CRS|
 
 
 ## Table of contents
-1. [Introduction](#intro)
-2. [Scope](#scope)
-3. [Overall Description](#description)
-    - 3.1 [Product Perspective](#pp)
-    - 3.2 [Interface](#interface)
+1. [Scope](#scope)
+2. [Introduction](#intro)
 4. [Use Cases](#uc)
     - 4.1 [UC01: render nameplate with AAS data](#uc01)
     - 4.2 [UC02: render nameplate with reference to AAS data](#uc02)
-5. [System Requirements](#requirements)
+5. [User Requirements](#requirements)
     - 5.1 [Functional Requirements](#fr)
         * 5.1.1 [FR.001 Widely adapted format for application interface](#fr01)
         * 5.1.2 [FR.002 data for nameplate generation](#fr02)
@@ -29,26 +27,15 @@
         * 5.2.4 [NFR.004 Maintainability](#nfr04)
         * 5.2.5 [NFR.005 License](#nfr05)
 
-## 1 Introduction <a name="intro"></a>
+## 1 Scope <a name="scope"></a>
 
-The objective of this document is to provide a detailed overview of the product by outlining guidelines and requirements. Thus, setting the foundation of the project and creating a baseline of requirements for everyone involved in the project. Furthermore, it should specify the requirements for this software from a users and customers perspective, enabling the developing team to understand the idea and vision behind the product and are able to transform them into specific requirements for the final product.
+The objective of this document is to provide a detailed overview of the customer problem by outlining guidelines and requirements. Thus, setting the foundation of the project and creating a baseline of requirements for everyone involved in the project. Furthermore, it should specify the requirements for this software from a users and customers perspective, enabling the developing team to understand the idea and vision behind the product and are able to transform them into specific requirements for the final product.
 
-## 2 Scope <a name="scope"></a>
+## 2 Introduction <a name="intro"></a>
 
 The main objective of this project is to create a nameplate generator for an Asset Administration Shell, also known as “AAS”. It shall be developed as a server application providing a machine readable Interface. Data input will be in the form of a well known format and should not need additional training for users of the product to understand the format. For the interface with the application, documentation for the applications interface shall be written in a both human and machine readable format. Additional documentation shall be provided in a human readable format, giving more detail on using the application.  The application shall be tested to ensure compatibility with a diverse AAS server infrastructure.
 The purpose of creating digital nameplates is to make nameplates environment-friendly due to a paper free solution. Moreover, it provides access to customers everywhere since it is not physically bound to a specific place. Not to mention the virtually unlimited space that can be used to display the information in more detail in reference to multiple assets. Furthermore, the information is dynamic. Thus, it can easily be changed and modified if necessary. 
 The nameplate generator is for customers that not only want to generate and print the type plates but also use it as a modern solution to provide a better service for their company as well as their own customers. It guarantees a simpler information collection process as well as unlimited access from any place. 
-
-## 3 Overall Description <a name="description"></a>
-
-## 3.1 Product Perspective <a name="perspective"></a>
-
-the application will be a server side application receiving data and rendering a nameplate as defined by the received data. It shall be deployed on a server and accessed through the internet. 
-The product relies on the AAS, which provides the information about the assets the product is going to display and utilize. The application shall be able to receive AAS data directly as input or as a reference and shall extract the needed AAS data from given reference.
-
-## 3.2 Interface <a name="interface"></a>
-
-The applications interface shall be language independent and shall use widely adopted format. It should provide the user with a structured interface to specify nameplate layout and AAS data. The application shall be able to handle AAS data directly and through a reference to a external data source. It shall load externally referenced AAS data on its own and use it for rendering the nameplate generator.
 
 ## 4 Use Cases <a name="usecase"></a>
 
@@ -74,9 +61,9 @@ The applications interface shall be language independent and shall use widely ad
 |Postcondition on success|The application loads the AAS data from the reference and renders the nameplate according to the input data and the referenced AAS data|
 |Triggering event|the user calls the applications interface specific to rendering a nameplate with referencing AAS data|
 
-## 5 System Requirements <a name="requirements"></a>
+## 5 Customer Requirements <a name="requirements"></a>
 
-the requirements are described with ID and Overview, enabling the developing team to understand the requirements and fulfill them in their developing process.
+Requirements are described with ID and Overview, enabling the developing team to understand the requirements and fulfill them in their developing process.
 
 ## 5.1	Functional Requirements <a name="fr"></a>
 
@@ -87,7 +74,7 @@ the requirements are described with ID and Overview, enabling the developing tea
 |Overview|The interface is built on a widely adopted format. It shall be language independent. The interface should not limit the choice of clients. It shall be accessible by a wide range of clients.|
 |Fit criterion|The interface shall not require a specific language or client. Client libraries for the chosen interface format should be available an major platforms and programming languages.|
 
-## 5.1.2 FR.002 data for nameplate generation <a name="fr02"></a>
+## 5.1.2 FR.002 data source for nameplate generation <a name="fr02"></a>
 
 |Requirement ID|FR.002|
 |--------------|------|
