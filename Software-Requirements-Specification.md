@@ -2,13 +2,8 @@
 
 |Version|Date|Author|Comment|
 |-----|-----------|------------|---------------------|
-|1.0|04.10.2022|Adrian Khairi |Initialized the SRS and created a first version |
-|1.1|06.10.2022|Adrian Khairi |Fixed inaccuracies, e.g., diagrams and refined the formulation with Adrian Khairi’s - and Erika Zhang’s review|
-|1.2|09.10.2022|Adrian Khairi |Corrected the document with Adrian Khairi’s, Mika Kuge’s, Erika Zhang’s and the customer’s comments |
-|1.3|14.10.2022|Adrian Khairi |Refined the document with Adrian Khairi’s and Erika Zhang’s comments|
-|1.4|22.10.2022|Adrian Khairi |Added chapter prototype with the assistance of Mika Kuge and Maris Koch’s User Manual|
-|1.5|05.04.2022|Adrian Khairi |Refined the document with Janin Ahlemeyer’s and Erika Zhang’s comments|
-|2.0|09.05.2022|Adrian Khairi |Made final improvements|
+|1.0|13.10.2023|Tristan Kopp |first version|
+
 
 ## Table of contents
 1. [Introduction](#intro)
@@ -27,13 +22,12 @@
     - 4.5 [UC05 Download in PNG format](#45-uc05-download-in-png-format-)
 5. [System Requirements](#sr)
     - 5.1 [Functional Requirements](#fr)
-        * 5.1.1 [DNG.GUI.001 Responsive and compatible GUI](#511-dnggui001-responsive-and-compatible-gui-)
-        * 5.1.2 [DNG.GUI.002 Download menu for SVG and PNG format](#512-dnggui002-download-menu-for-svg-and-png-format-)
-        * 5.1.3 [DNG.GUI.003 Search functionality](#513-dnggui003-search-functionality-)
-        * 5.1.4 [DNG.GUI.004 Navigation buttons](#514-dnggui004-navigation-buttons-)
-        * 5.1.5 [DNG.GUI.005 QR-code generator](#515-dnggui005-qr-code-generator-)
-        * 5.1.6 [DNG.GUI.006 Nameplate generator](#516-dnggui006-nameplate-generator-)
-        * 5.1.7 [DNG.GUI.007 Error handling](#517-dnggui007-error-handling-)
+        * 5.1.1 [FR.001 Application type](#REQ1)
+        * 5.1.2 [FR.002 Widely adapted format for application interface](#REQ2)
+        * 5.1.3 [FR.003 Data for nameplate generaton](#REQ3)
+        * 5.1.4 [FR.004 QR-code generator](#REQ4)
+        * 5.1.5 [FR.005 Nameplate generator](#REQ5)
+        * 5.1.6 [FR.006 Error handling](#REQ6)
     - 5.2 [Non-functional Requirements](#nfr)
         * 5.2.1 [DNG.USER.001 User-friendly](#521-dnguser001-user-friendly-)
         * 5.2.2 [DNG.PERF.001 Performance](#522-dngperf001-performance-)
@@ -86,85 +80,24 @@ The communication architecture abides the client-server model thus employing a R
 
 ## 4 Use Cases <a name="uc"></a>
 
-![image](https://user-images.githubusercontent.com/96543571/200068057-8197c1f3-19bc-4168-bc34-d72ba7f50422.png)
-
-*Figure 4.1: Use Case diagram*
-
-## 4.1 UC01 Select a Server <a name="UC01"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068109-7ebb4458-7f87-4728-b17c-935ce8e44a9f.png)
-
-*Figure 4.2: Select a server flow chart*
-
 |Use Case ID|UC01|
 |----------------|-----------------------------|
-|Description|The user gains access to a server by entering the server address into the search bar. When clicking on the search bar a suggestion lists opens and shows the most visited servers.|
+|Description|The user wants a rendered nameplate for given AAS data. The user sends the data to the applications interface and receives a rendered nameplate|
 |Involved roles|User, AAS-Server|
-|System boundary|AAS-Server, web browser|
-|Precondition|The user knows the server address and the server must exist as well as being available. |
-|Postcondition on success|The interface visualizes a table filled with all the components that the server contains.|
-|Triggering event|The user opens the website and wants to view the components of a specific server.|
-
-
-## 4.2 UC02 Browse the Server <a name="UC02"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068180-7610ef08-edc9-4de4-9065-a437784555fb.png)
-
-*Figure 4.3: Browse the server flow chart*
+|System boundary|AAS-Server|
+|Precondition|The server address is known. The user has prepared input data including AAS data and nameplate layout |
+|Postcondition on success|The application renders the nameplate according to the input data and returns it to the user|
+|Triggering event|The user calls the applications interface specific to rendering a nameplate with given AAS data|
 
 |Use Case ID|UC02|
 |----------------|-----------------------------|
-|Description|Acquire the information of an asset by searching for the product name in the component table directly or with the search bar.|
-|Involved roles|User, AAS-Server|
-|System boundary|AAS-Server, web browser|
-|Precondition|The user knows the name of the product and is on the right server containing that specific product. |
-|Postcondition on success|The table displays the product names of the assets that match the search key.|
-|Triggering event|The user wants to find a certain product.|
+|Description|The user wants a rendered nameplate for a given reference to AAS data. The user sends the layout data for the nameplate and a reference to the AAS data to the application interface and receives a rendered nameplate|
+|Involved roles|User, AAS-Server, external AAS storage|
+|System boundary|AAS-Server, external AAS storage|
+|Precondition|The user has defined the nameplate layout n the format needed bey the application and has a reference to the AAS data |
+|Postcondition on success|The application loads the AAS data from the reference and renders the nameplate according to the input data and the referenced AAS data|
+|Triggering event|The user calls the applications interface specific to rendering a nameplate with referencing AAS data|
 
-## 4.3 UC03 Select and view an asset <a name="UC03"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068251-249d2518-4b40-4113-8318-957569d62dc4.png)
-
-*Figure 4.4: Select and view an asset flow chart*
-
-|Use Case ID|UC03|
-|----------------|-----------------------------|
-|Description|It describes the selection of an asset and displaying the data regarding it.|
-|Involved roles|User, AAS-Server|
-|System boundary|AAS-Server, web browser|
-|Precondition|The user is on the right server containing that specific product. Additionally, if there are multiple assets with the same name, the user knows which one they are searching for.|
-|Postcondition on success|The user is lead to a page displaying the data regarding the chosen asset.|
-|Triggering event|The user wants to view the data of a selected product. |
-
-## 4.4 UC04 Download in SVG format <a name="UC05"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068452-227543af-c3e1-489f-8646-3764a75d590f.png)
-
-*Figure 4.5: Download in SVG format flow chart*
-
-|Use Case ID|UC04|
-|----------------|-----------------------------|
-|Description|The nameplate shall be downloaded in SVG format.|
-|Involved roles|User, User’s device|
-|System boundary|Web browser|
-|Precondition|The user’s device has enough space to store the file.|
-|Postcondition on success|A SVG version of the nameplate is on the user’s device.|
-|Triggering event|The user wants to download the nameplate in a SVG format. |
-
-## 4.5 UC05 Download in PNG format <a name="UC06"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200068540-fe4e3c5c-ef26-4c0f-8fa3-02e130212cb2.png)
-
-*Figure 4.6: Download in PNG format flow chart*
-
-|Use Case ID|UC05|
-|----------------|-----------------------------|
-|Description|The nameplate shall be downloaded in PNG format.|
-|Involved roles|User, User’s device|
-|System boundary|Web browser|
-|Precondition|The user’s device has enough space to store the file.|
-|Postcondition on success|A PNG version of the nameplate is on the user’s device.|
-|Triggering event|The user wants to download the nameplate in a PNG format.|
 
 ## 5 System Requirements <a name="sr"></a>
 
@@ -174,68 +107,48 @@ The requirements shall be described using a requirement number, an overview desc
 
 The requirements shall be described using a requirement number, an overview describing the requirement, originator, fit criterion and a priority number. The requirements shall be ranked from 0 to 5. 0 being the least important and 5 being the highest priority. This enables the developers to determine which requirements, have a higher priority and therefore need to be dealt with first or which ones are rather optional.
 
-## 5.1.1 DNG.GUI.001 Responsive and compatible GUI <a name="REQ1"></a>
+## 5.1.1 FR.001 Application Type <a name="REQ1"></a>
 
-|Requirement ID|DNG.GUI.001|
+|Requirement ID|FR.001|
 |----------------|-----------------------------|
-|Overview|The interface is built on a responsive web design thus it can be accessed on phone and laptop and the view shall adjust according to the user’s device. It shall also be compatible with multiple browsers.|
-|Priority|2|
+|Overview|The application shall be developed as server application. It should be usable on all common OS. The application shall provide a machine readable interface.|
 |Originator|Customer|
-|Fit Criterion|Testing whether there is a similar design on laptop and phone as well as on different Browsers, for instance Chrome, Firefox and Edge.|
+|Fit Criterion|The application shall compile on Linux on windows. It shall run on Linux and Windows. The application interface should be testable with automated tests.|
 
-## 5.1.2 DNG.GUI.002 Download menu for SVG and PNG format <a name="REQ3"></a>
-
-|Requirement ID|DNG.GUI.002|
+## 5.1.2 FR.002 Widely adapted format for application interface <a name="REQ2"></a>
+|Requirement ID|FR.002|
 |----------------|-----------------------------|
-|Overview|The nameplates are downloaded onto the user’s device.|
-|Priority|4|
+|Overview|The interface is built on a widely adopted format. It shall be language independent. The interface should not limit the choice of clients. It shall be accessible by a wide range of clients.|
 |Originator|Customer|
-|Fit Criterion|A SVG or PNG version of the exact nameplate displayed on the page shall be on the user’s device and the user is notified about the successful download. The format depends on which button is pressed.|
+|Fit Criterion|The interface shall not require a specific language or client. Client libraries for the chosen interface format should be available an major platforms and programming languages.|
 
-## 5.1.3 DNG.GUI.003 Search functionality <a name="REQ4"></a>
-
-|Requirement ID|DNG.GUI.003|
+## 5.1.3 FR.003 Data source for nameplate generation <a name="REQ3"></a>
+|Requirement ID|FR.003|
 |----------------|-----------------------------|
-|Overview|The search functions allow the user to search for a certain product or a server.|
-|Priority|3|
+|Overview|The application shall use AAS data for nameplate generation. The user shall be able to choose how AAS data is provided. It shall be possible to provide AAS data directly as input or provide a reference to AAS data. When a reference to AAS data is given, the application shall use the referenced AAS data for nameplate generation|
 |Originator|Customer|
-|Fit Criterion|It requires a search bar where the user can type in the server or product name with the assistance of autocomplete. When clicking the search button, the right asset on server shall be displayed for the user. |
+|Fit Criterion|Generated output shall not differ if AAS data is provided directly or via a reference. It shall contain only data from given AAS data|
 
-## 5.1.4 DNG.GUI.004 Navigation buttons <a name="REQ5"></a>
-
-|Requirement ID|DNG.GUI.004|
+## 5.1.4 FR.004 QR-Code generator <a name="REQ4"></a>
+|Requirement ID|FR.004|
 |----------------|-----------------------------|
-|Overview|When clicking the back button the user shall be led to the page, he previously viewed, while being directed to the following page when clicking the forward button.|
-|Priority|1|
+|Overview|The application is able to generate QR-codes for the nameplates.|
 |Originator|Customer|
-|Fit Criterion|With the back button the user shall be able to move to the previous page. Navigating to the root shall be possible, e.g., from detail page to table page to home page. The forward button shall forward the user to the next page.|
+|Fit Criterion|Generated QR-codes shall correspond to the DIN Standard and contain information in the following order: General Information, Technical Specification, Certificates and Patents|
 
-## 5.1.5 DNG.GUI.005 QR-code generator <a name="REQ6"></a>
-
-|Requirement ID|DNG.GUI.005|
-|----------------|-----------------------------|
-|Overview|The application is able to generate QR-codes for the nameplates. |
-|Priority|5|
-|Originator|Customer|
-|Fit Criterion|QR-codes shall be generated for every asset and visible on the detail page. They shall correspond to the DIN Standard and contain information in the following order: General Information, Technical Specification, Certificates and Patents.|
-
-## 5.1.6 DNG.GUI.006 Nameplate generator <a name="REQ7"></a>
-
-|Requirement ID|DNG.GUI.006|
+## 5.1.5 FR.005 Nameplate generator <a name="REQ5"></a>
+|Requirement ID|FR.005|
 |----------------|-----------------------------|
 |Overview|It can create nameplates for the chosen asset.|
-|Priority|5|
 |Originator|Customer|
-|Fit Criterion|Nameplates according to the DIN standard shall be generated out of the asset the user chose. It shall contain all the necessary information such as general Information, warning signs, certificates and a QR-code. A small version shall be displayed on the detail page. |
+|Fit Criterion|Nameplates according to the DIN standard shall be generated out of the asset the user chose. It shall contain all the necessary information such as general Information, warning signs, certificates and a QR-code.|
 
-## 5.1.7 DNG.GUI.007 Error handling <a name="REQ9"></a>
-
-|Requirement ID|DNG.GUI.007|
+## 5.1.6 FR.006 Error handling <a name="REQ6"></a>
+|Requirement ID|FR.006|
 |----------------|-----------------------------|
-|Overview|The system has an error handling.|
-|Priority|4|
-|Originator|Team|
-|Fit Criterion|When the server is down or does not exist, the user shall be notified.|
+|Overview|The system has sufficient error handling.|
+|Originator|Customer|
+|Fit Criterion|The application shall handle malformed input data gracefully. In case of malformed input data or other circumstances preventing the application to render a nameplate, it shall fail gracefully and return an appropriate error message to the user. It shall not stop working without a detailed error message.|
 
 ## 5.2	Non-functional Requirements <a name="nfr"></a>
 ## 5.2.1 DNG.USER.001 User-friendly <a name="NREQ1"></a>
