@@ -3,6 +3,7 @@
 |Version|Date|Author|Comment|
 |-----|-----------|------------|---------------------|
 |1.0|13.10.2023|Tristan Kopp |first version|
+|1.1|17.10.2023|Tristan Kopp |changed NFR|
 
 
 ## Table of contents
@@ -29,11 +30,11 @@
         * 5.1.5 [FR.005 Nameplate generator](#REQ5)
         * 5.1.6 [FR.006 Error handling](#REQ6)
     - 5.2 [Non-functional Requirements](#nfr)
-        * 5.2.1 [DNG.USER.001 User-friendly](#521-dnguser001-user-friendly-)
-        * 5.2.2 [DNG.PERF.001 Performance](#522-dngperf001-performance-)
-        * 5.2.3 [DNG.REL.001 Reliability](#523-dngrel001-reliability-)
-        * 5.2.4 [DNG.REL.001 Maintainability](#524-dngmain001-maintainability-)
-        * 5.2.5 [DNG.LIC.001 License](#525-dngmain001-license-)
+        * 5.2.1 [NFR.001 User-friendly](#NREQ1)
+        * 5.2.2 [NFR.002 Performance](#NREQ2)
+        * 5.2.3 [NFR.003 Reliability](#NREQ3)
+        * 5.2.4 [NFR.004 Maintainability](#NREQ4)
+        * 5.2.5 [NFR.005 License](#NREQ5)
 6. [UI sketches](#uis)
 7. [Prototype](#prot)
 8. [Bug fixes](#bf)
@@ -151,50 +152,45 @@ The requirements shall be described using a requirement number, an overview desc
 |Fit Criterion|The application shall handle malformed input data gracefully. In case of malformed input data or other circumstances preventing the application to render a nameplate, it shall fail gracefully and return an appropriate error message to the user. It shall not stop working without a detailed error message.|
 
 ## 5.2	Non-functional Requirements <a name="nfr"></a>
-## 5.2.1 DNG.USER.001 User-friendly <a name="NREQ1"></a>
+## 5.2.1 NFR.001 User-friendly <a name="NREQ1"></a>
 
-|Requirement ID|DNG.USER.001|
+|Requirement ID|NFR.001|
 |----------------|-----------------------------|
-|Overview|The application should be user-friendly, thus, a user with no experience with the website shall be able to use it effortlessly.|
-|Priority|5|
+|Overview|The application should be user-friendly, thus, a user with no experience with the interface shall be able to use it effortlessly.|
 |Originator|Customer|
-|Fit Criterion|An inexperienced user shall be able to navigate through the page in two minutes and use search functions in 30 seconds. If the user knows the right server and product name, it shall take them one minute to get to the detail page of the asset they were trying to look at and 20 seconds to download a SVG or PNG version of the nameplate.|
+|Fit Criterion|An inexperienced user shall be able to understand the application interface in two minutes. The user shall be able to understand the layout format in less than 1 hour. Given a layout format and AAS data or a reference to AAS data, a user shall be able to request a nameplate in less than 10 Minutes|
 
-## 5.2.2 DNG.PERF.001 Performance <a name="NREQ2"></a>
+## 5.2.2 NFR.002 Performance <a name="NREQ2"></a>
 
-|Requirement ID|DNG.PERF.001|
+|Requirement ID|NFR.002|
 |----------------|-----------------------------|
-|Overview|The software should maintain a high performance in terms of how fast a website loads including the time fetching data from the server and displaying it.|
-|Priority|3|
+|Overview|The software should maintain a high performance in terms of how data processing speed and nameplate generation. This also includes fetching AAS data from an external source if a reference is given|
 |Originator|Customer|
-|Fit Criterion|The standard loading time of websites is one to two seconds. However, taken into consideration that it depends on the internet connection as well, the pages will load in a duration of well below seven seconds.|
+|Fit Criterion|The standard request time will be no longer than 5 seconds. This time doesn't include network delay for both request and answer.|
 
-## 5.2.3 DNG.REL.001 Reliability <a name="NREQ3"></a>
+## 5.2.3 NFR.003 Reliability<a name="NREQ3"></a>
 
-|Requirement ID|DNG.REL.001|
+|Requirement ID|NFR.003|
 |----------------|-----------------------------|
 |Overview|The application needs to be reliable in terms of containing the right information. |
-|Priority|4|
 |Originator|Customer|
 |Fit Criterion|The nameplates and QR-codes have to be generated according to the DIN standard. The information must belong to the chosen asset meaning there shall not be a false exchange of data regarding different assets.|
 
-## 5.2.4 DNG.MAIN.001 Maintainability <a name="NREQ4"></a>
+## 5.2.4 NFR.004 Maintainability <a name="NREQ4"></a>
 
-|Requirement ID|DNG.MAIN.001|
+|Requirement ID|NFR.004|
 |----------------|-----------------------------|
 |Overview|The website requires a high maintainability.|
-|Priority|3|
 |Originator|Team|
 |Fit Criterion|Each team member shall be able to read and understand the code as well as knowing how to make changes. Additionally, developers not belonging to the team shall be able to do so as well after reading the code for five hours. |
 
-## 5.2.5 DNG.MAIN.001 License <a name="NREQ5"></a>
+## 5.2.5 NFR.005 License <a name="NREQ5"></a>
 
-|Requirement ID|DNG.MAIN.001|
+|Requirement ID|NFR.005|
 |----------------|-----------------------------|
 |Overview|The product is an open source software thus a license for publishing it is required.|
-|Priority|5|
 |Originator|Team|
-|Fit Criterion|The product is published under the MIT license and it is added to the GitHub.|
+|Fit Criterion|The product shall published under a license approved by the Open Source Initiative and will be added to GitHub.|
 
 ## 6 UI sketches <a name="uis"></a>
 
@@ -206,7 +202,7 @@ After searching for a server by clicking on the magnifying glass the user is led
 
 ## 7 Prototype <a name="prot"></a>
 
-This chapter is written based on the [User Manual](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual) in the GitHub Wiki and serves as a foundation for the implementation of the project as well as the prototype.
+This chapter is written based on the [User Manual](../User-Manual) in the GitHub Wiki and serves as a foundation for the implementation of the project as well as the prototype.
 As described in the previous chapter a [Figma Prototype](https://www.figma.com/proto/txYBDE6dJya51ZhB1Um5bT/UI_sketch?node-id=38%3A509&starting-point-node-id=38%3A509&scaling=scale-down) has been created for the UI concept, however, the design is an objective of the fourth semester. Therefore, the proof of concept shall mostly contain the functional aspects. 
 The application shall be a single page application, thus, the current web page is dynamically rewritten with new data so the user never switches to another page unless they click on a link to an external website. 
 The home page contains a navigation bar consisting of a back button that enables the user to return to the previous page. This is accomplished by using the "React Router" library . The library writes into the browser history, which allows for naviga-tion using the navigation buttons of the browser as well as buttons in the application itself. On the right side of the bar there shall be a home button, which directs the user to the start page and an about  button, that displays fur-ther information about the project including but not limited to license information. Lastly, there is a link to the GitHub project. Furthermore, the start page contains a search bar, where the user can enter a server address. By clicking on the button illustrated as a magnifying glass the application connects to the server with the given address. If the server with the address responds, the user shall be forwarded to a list of assets that the server contains. 
