@@ -178,30 +178,24 @@ The communication architecture abides the client-server model thus employing a R
 
 |Subsystem specification ID|MOD01|
 |-------------|--------------------|
-|System requirements covered|<p>DNG.GUI.001</p> <p>DNG.GUI.002</p> <p>DNG.GUI.003 </p> <p>DNG.USER.001</p> <p>DNG.GUI.004 </p> <p>DNG.GUI.007</p>|
-|Service|<p>The web interface contains the dark and light mode button that enables the user to toggle between a dark and light color theme. A back button which the user can use to navigate to the previous view. Additionally, it contains a home and an about button. Thus, the user can directly be forwarded to the start page and about page.</p><p>Further Buttons and input fields allow the user to interact with the page according to the current state of the page</p>|
-|Interfaces|UI, hardware, software, communication|
-|External data|none|
+|System requirements covered|<p>FR.001</p> <p>FR.002</p> <p>FR.003 </p> <p>FR.006</p> <p>NFR.001</p> <p>NFR.002</p> <p>NFR.003</p> |
+|Service|The rest api provides the restpoints for generating nameplates with given AAS data. the parameters of the endpoints include all needed data to generate a template. Endpoints for transferring AAS data directly and with a reference to AAS data shall be included.|
 |Module documentation|[MOD01 Web Interface](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD01-Web-Interface)|
 
 ## 7.2 MOD02 Data Acquisition <a name="MOD02"></a>
 
 |Subsystem specification ID|MOD02|
 |-------------|--------------------|
-|System requirements covered|<p>DNG.GUI.003</p> <p>DNG.GUI.005</p> <p>DNG.REL.001</p> <p>DNG.PERF.001</p>|
-|Service|The application must request all asset data form an AAS-Server using its REST-API interface. The different datasets needed for the website to work are implemented in this module. On request the server sends more data than necessary to generate a digital nameplate. Therefore, the raw data from the server must be filtered and checked for completeness and errors to allow further processing in the generation of the nameplate and display of the data.|
-|Interfaces|UI, hardware, software|
-|External data|<p>Asset list</p> <p>Asset data</p>|
+|System requirements covered|<p>FR.003</p> <p>FR.006</p> <p>NFR.002</p> <p>NFR.003</p><p>NfR.004</p> |
+|Service|The application must request all asset data form an AAS-Server using its REST-API interface. The different datasets needed for the application to work are implemented in this module. On request the server sends more data than necessary to generate a digital nameplate. Therefore, the raw data from the server must be filtered and checked for completeness and errors to allow further processing in the generation of the nameplate and display of the data.|
 |Module documentation|[MOD02 Data Acquisition](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD02-Data-Acquisition)|
 
 ## 7.3 MOD03 Nameplate generation <a name="MOD03"></a>
 
 |Subsystem specification ID|MOD03|
 |-------------|--------------------|
-|System requirements covered|<p>DNG.GUI.005</p> <p>DNG.GUI.006</p>|
+|System requirements covered|<p>FR.003</p> <p>FR.004</p> <p>FR.005</p> <p>FR.006</p> <p>NFR.002</p> <p>NFR.003</p> <p>NFR.004</p> |
 |Service|It generates a nameplate corresponding to the DIN standard . It contains general Information, warning signs, certificates and a QR-code.|
-|Interfaces|UI, hardware|
-|External data|Asset data|
 |Module documentation|[MOD03 Nameplate Generation](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD03-Nameplate-Generation)|
 
 ## 8 Technical Concept <a name="tc"></a>
