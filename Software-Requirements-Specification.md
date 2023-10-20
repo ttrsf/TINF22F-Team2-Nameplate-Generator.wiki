@@ -1,228 +1,215 @@
-
 ## Version Control
 
 |Version|Date|Author|Comment|
 |-----|-----------|------------|---------------------|
-|1.0|20.10.2023|Simon Luz|Initialize and create a first draft of the SAS|
+|1.0|13.10.2023|Tristan Kopp |first version|
+|1.1|17.10.2023|Tristan Kopp |changed NFR|
 
 
 ## Table of contents
 1. [Introduction](#intro)
 2. [Scope](#scope)
-3. [System Overview](#so)
-    - 3.1 [System Environment](#sye)
-    - 3.2 [Software Environment](#soe)
-    - 3.3 [Quality Attributes](#qa)
-        * 3.3.1 [Maintainability](#ma)
-        * 3.3.2 [Performance](#pe)
-        * 3.3.3 [Compatibility](#co)
-        * 3.3.4 [Reliability](#re)
-4. [Architecture](#ar)
-    - 4.1 [Architectural Concept](#arc)
-    - 4.2 [Architectural Model](#am)
-5. [System design](#sd)
-6. [Product Perspective](#pp)
-    - 6.1 [User Interfaces](#ui)
-    - 6.2 [Hardware Interface](#hi)
-    - 6.3 [Software Interfaces](#si)
-    - 6.4 [Communication Interface](#ci)
-7. [Subsystem specification](#ss)
-    - 7.1 [MOD01 Web interface](#71-mod01-web-interface-)
-    - 7.2 [MOD02 Data Acquisition](#72-mod02-data-acquisition-)
-    - 7.3 [MOD03 Nameplate generation](#73-mod03-nameplate-generation-)
-8. [Technical Concept](#tc)
-    - 8.1 [Single-page application](#spa)
-    - 8.2 [Component-based development](#cbd)
-    - 8.3 [Deployment](#d)
-    - 8.4 [Data validation](#dv)
-    - 8.5 [Exception handling](#eh)
-9. [References](#ref)
+3. [Overall Description](#od)
+    - 3.1 [Product Perspective](#pp)
+        * 3.1.1 [User Interfaces](#ui)
+        * 3.1.2 [Hardware Interfaces](#hi)
+        * 3.1.3 [Software Interfaces](#si)
+        * 3.1.4 [Communication Interfaces](#314-communication-interface-)
+4. [Use Cases](#uc)
+    - 4.1 [UC01 Select a Server](#41-uc01-select-a-server-)
+    - 4.2 [UC02 Browse the Server](#42-uc02-browse-the-server-)
+    - 4.3 [UC03 Select and view an asset](#43-uc03-select-and-view-an-asset-)
+    - 4.4 [UC04 Download in SVG format](#44-uc04-download-in-svg-format-)
+    - 4.5 [UC05 Download in PNG format](#45-uc05-download-in-png-format-)
+5. [System Requirements](#sr)
+    - 5.1 [Functional Requirements](#fr)
+        * 5.1.1 [FR.001 Application type](#REQ1)
+        * 5.1.2 [FR.002 Widely adapted format for application interface](#REQ2)
+        * 5.1.3 [FR.003 Data for nameplate generaton](#REQ3)
+        * 5.1.4 [FR.004 QR-code generator](#REQ4)
+        * 5.1.5 [FR.005 Nameplate generator](#REQ5)
+        * 5.1.6 [FR.006 Error handling](#REQ6)
+    - 5.2 [Non-functional Requirements](#nfr)
+        * 5.2.1 [NFR.001 User-friendly](#NREQ1)
+        * 5.2.2 [NFR.002 Performance](#NREQ2)
+        * 5.2.3 [NFR.003 Reliability](#NREQ3)
+        * 5.2.4 [NFR.004 Maintainability](#NREQ4)
+        * 5.2.5 [NFR.005 License](#NREQ5)
+6. [UI sketches](#uis)
+7. [Prototype](#prot)
+8. [Bug fixes](#bf)
 
 ## 1 Introduction <a name="intro"></a>
 
-The purpose of this document is to provide a detailed description of the software architecture for the digital nameplate generator by focusing on four key quality attributes: Maintainability, performance, compatibility and reliability. These attributes were selected from the ISO/IEC 25010 quality model based on their importance in the design and development of the application
+The objective of this document is to provide a detailed overview of the product by outlining guidelines and specifications. Thus, setting the foundation of the project and creating an agreement for all the stakeholders involved. Furthermore, it should operate as a bridge between product management development. Therefore, helping the technical team to design and develop the software. 
 
 ## 2 Scope <a name="scope"></a>
 
-The digital nameplate generator creates nameplates for assets managed in an Asset Administration Shell, also known as “AAS”. Assets eligible for a nameplate, contain a section of data that describes the most important aspects of the asset including but not limited to information about the manufacturer, serial number, year of production and product markings. An AAS Server can be accessed via a REST-API to obtain the stored data.\
-A application shall be created that can generate a digital nameplate according to the DIN standard . The user shall provide the AAS data directly or as a reference to an AAS Server. The application shall be able to fetch AAS data from given reference
+The main objective of this project is to create a nameplate generator for an Asset Administration Shell, also known as “AAS”. Furthermore, a user-friendly front-end application shall be designed and implemented utilizing React. This includes a home page where the user can enter a server address. After selecting the server, the user shall be directed to a user interface (UI) listing all the components available on the server. Additionally, the interface shall display the data regarding the asset chosen by the user in an organized and clear structure. Both search functions contain autocomplete. The interface allows the communication between any AAS server through REST-API as well as the ability to generate QR codes according to the DIN standard. Additionally, there shall be an option to download the data in SVG or PNG format. The application shall be tested to ensure compatibility with a diverse AAS server infrastructure.
+The purpose of creating digital nameplates is to make nameplates environment-friendly due to a paper free solution. Moreover, it provides access to customers everywhere since it is not physically bound to a specific place. Not to mention the virtually unlimited space that can be used to display the information in more detail in reference to multiple assets. Furthermore, the information is dynamic. Thus, it can easily be changed and modified if necessary. 
+The nameplate generator is for customers that not only want to generate and print the type plates but also use it as a modern solution to provide a better service for their company as well as their own customers. It guarantees a simpler information collection process as well as unlimited access from any place. 
 
-## 3 System Overview <a name="so"></a>
+## 3 Overall Description <a name="od"></a>
 
-## 3.1 System Environment <a name="sye"></a>
+## 3.1 Product Perspective <a name="pp"></a>
 
-The application shall be implemented as server application. Services are Provided over Hypertext Transfer Protocol (Secure) (HTTPS). Therefore the application server shall be reacheble from the internet. A connection to an AAS Server is also needed, as a refernece to AAS Data can be provided, wich shall be fetched via the REST-API provided by a separate AAS-Server.
+As visible in figure 2.1, the front-end application is a React based project built using HyperText Markup Language (HTML), JavaScript (JS) and Cascading Style Sheets (CSS). It shall be deployed on a server and accessed through the internet with a web browser. 
+The product relies on the AAS, which provides the information about the assets the product is going to display and utilize. This is accomplished with requests using the REST-API. 
+The user’s web browser acts as the execution environment loading the application through Hypertext Transfer Protocol (Secure), also known as HTTP(S), as well as acquiring the data through REST-API from the AAS-Server.
 
-## 3.2 Software Environment <a name="soe"></a>
+![image](https://user-images.githubusercontent.com/96543571/200067955-e98e19cf-fb89-4739-b3d5-405ca32a5257.png)
 
-The application shall be developed with the programming Language JAVA and the framework SRPING BOOT.\
-JAVA is a programming Language developed primaraly by Oracle. It follows the write once, run everywhere principle, therefore needing an execution environment, called Java Virtual Machine (JVM). JVMs are available from multiple vendors, both paid and open source versions.[3]\
-SPRING BOOT is a open source framwork for JAVA, maintained by VMware Tanzu. It consists of multiple Modules, providing specific features most common used in JAVA applications, for Example Dependency Injection. SPRING BOOT is tailored on building server applications providing services with a HTTPS interface.[4]
+*Figure 2.1:  Client Model Deployment Diagram*
 
-## 3.3 Quality Attributes <a name="qa"></a>
 
-![image](https://user-images.githubusercontent.com/96543571/200065988-093f5547-bb61-4ef3-bbbe-8630680f0a55.png)
+## 3.1.1 User Interfaces <a name="ui"></a>
 
-*Figure 3.1 Software Product Quality Model*
+A graphical user interface (GUI) consisting of a home, table and detail page need to be designed and created. It shall be coherent, e.g., using terminology effortlessly understood by the intended users or rather the target group as well as consisting of a dynamic design meaning it shall adapt to different screen sizes, e.g. smart phone and laptop. Users shall be able to search for a server or a certain product in 30 sec-onds. The user shall easily recognize sections of the GUI with the assistance of vis-ual cues such as arrows, bold fonts and highlighting.
+The interface has to be consistent, e.g., the buttons and formulations have to be the same throughout the pages. Additionally, the interface shall be compatible to multiple browsers, e.g., Chrome, Firefox and Edge.
 
+## 3.1.2 Hardware Interface <a name="hi"></a>
 
-## 3.3.1 Maintainability <a name="ma"></a>
+Since the application runs using the internet, it requires the aptitude to connect to it. Additionally, it shall support most devices by running on smart phone as well as computers. 
 
-This attribute describes how efficiently the software can be modified for its improvement or adaptation.
+## 3.1.3 Software Interfaces <a name="si"></a>
 
-**Modularity**: How well the system is broken into discrete compartments to reduce complexity and ensure minimal impacts on other components, when changing one. This aspect can be facilitated by disintegrating the main objective into smaller subgoals, thus separating the system into subsystems.
+The system shall use React v18.2.0 and request the data using HTML5 fetch API. The single page front-end application shall be built using HTML, JS and CSS. Source and destination format of data include JSON. 
 
-**Modifiability**: Describes the degree to which a product or system can be effectively and efficiently modified without causing defects or decreasing the product quality. By creating modules, the code for the subsystems shall be a separate entity. Additionally, the code shall be divided into multiple classes hence changing one class shall have a minimal effect on other classes.
+## 3.1.4 Communication Interface <a name="ui"></a>
 
-**Testability**: Describes how well test criteria can be established and applied to determine whether they were met.
+The communication architecture abides the client-server model thus employing a REST-compliant web service. The system shall use the HTTP(S) for communication over the internet. 
 
-## 3.3.2 Performance <a name="pe"></a>
+## 4 Use Cases <a name="uc"></a>
 
-Moving on to the next characteristic which represents the product’s performance relative to the amount of resources applied under predefined conditions.
+|Use Case ID|UC01|
+|----------------|-----------------------------|
+|Description|The user wants a rendered nameplate for given AAS data. The user sends the data to the applications interface and receives a rendered nameplate|
+|Involved roles|User, AAS-Server|
+|System boundary|AAS-Server|
+|Precondition|The server address is known. The user has prepared input data including AAS data and nameplate layout |
+|Postcondition on success|The application renders the nameplate according to the input data and returns it to the user|
+|Triggering event|The user calls the applications interface specific to rendering a nameplate with given AAS data|
 
-**Time behaviour**: The latency, meaning the time spent responding to an event, for instance the average resonse time that should be well below seven seconds.
+|Use Case ID|UC02|
+|----------------|-----------------------------|
+|Description|The user wants a rendered nameplate for a given reference to AAS data. The user sends the layout data for the nameplate and a reference to the AAS data to the application interface and receives a rendered nameplate|
+|Involved roles|User, AAS-Server, external AAS storage|
+|System boundary|AAS-Server, external AAS storage|
+|Precondition|The user has defined the nameplate layout n the format needed bey the application and has a reference to the AAS data |
+|Postcondition on success|The application loads the AAS data from the reference and renders the nameplate according to the input data and the referenced AAS data|
+|Triggering event|The user calls the applications interface specific to rendering a nameplate with referencing AAS data|
 
-## 3.3.3 Compatibility <a name="co"></a>
 
-The quality goal compatibility describes the degree to which the system can exchange information with the AAS-Server and the interaction with different execution environments and hardware. Meaning the applications interface should be usable from a mutlitue of clients .
+## 5 System Requirements <a name="sr"></a>
 
-**Interoperability**: Defines the degree of two or more systems exchanging information and using said information, e.g. generating nameplates and QR-codes based on the asset data acquired through the REST-API from the AAS-server.
+The requirements shall be described using a requirement number, an overview describing the requirement, originator, fit criterion and a priority number. The requirements shall be ranked from 0 to 5. 0 being the least important and 5 being the highest priority. This enables the developers to determine which requirements, have a higher priority and therefore need to be dealt with first or which ones are rather optional.
 
-## 3.3.4 Reliability <a name="re"></a>
- 
-Moreover, the criterion reliability defines the ability of the system to continue operating under predefined conditions for a specified period of time.
+## 5.1  Functional Requirements <a name="fr"></a>
 
-**Maturity**: It describes how well the software meets standards and requirements during regular operation.
+The requirements shall be described using a requirement number, an overview describing the requirement, originator, fit criterion and a priority number. The requirements shall be ranked from 0 to 5. 0 being the least important and 5 being the highest priority. This enables the developers to determine which requirements, have a higher priority and therefore need to be dealt with first or which ones are rather optional.
 
-**Availability**: This characteristic outlines whether the user can access the application that should be available at any given time.
+## 5.1.1 FR.001 Application Type <a name="REQ1"></a>
 
-## 4 Architecture <a name="ar"></a>
+|Requirement ID|FR.001|
+|----------------|-----------------------------|
+|Overview|The application shall be developed as server application. It should be usable on all common OS. The application shall provide a machine readable interface.|
+|Originator|Customer|
+|Fit Criterion|The application shall compile on Linux on windows. It shall run on Linux and Windows. The application interface should be testable with automated tests.|
 
-## 4.1 Architectural Concept <a name="arc"></a>
+## 5.1.2 FR.002 Widely adapted format for application interface <a name="REQ2"></a>
+|Requirement ID|FR.002|
+|----------------|-----------------------------|
+|Overview|The interface is built on a widely adopted format. It shall be language independent. The interface should not limit the choice of clients. It shall be accessible by a wide range of clients.|
+|Originator|Customer|
+|Fit Criterion|The interface shall not require a specific language or client. Client libraries for the chosen interface format should be available an major platforms and programming languages.|
 
-```mermaid
-graph LR
-	subgraph external server
-	aas[AAS-Sever]
-	end
-	subgraph server
-	app[Application]
-	end
-	subgraph client pc
-	cli[Client]
-	end
-app --HTTPS--> aas
-cli --HTTPS--> app
-```
+## 5.1.3 FR.003 Data source for nameplate generation <a name="REQ3"></a>
+|Requirement ID|FR.003|
+|----------------|-----------------------------|
+|Overview|The application shall use AAS data for nameplate generation. The user shall be able to choose how AAS data is provided. It shall be possible to provide AAS data directly as input or provide a reference to AAS data. When a reference to AAS data is given, the application shall use the referenced AAS data for nameplate generation|
+|Originator|Customer|
+|Fit Criterion|Generated output shall not differ if AAS data is provided directly or via a reference. It shall contain only data from given AAS data|
 
-*Figure 4.1: Client Model Deployment Diagram*
+## 5.1.4 FR.004 QR-Code generator <a name="REQ4"></a>
+|Requirement ID|FR.004|
+|----------------|-----------------------------|
+|Overview|The application is able to generate QR-codes for the nameplates.|
+|Originator|Customer|
+|Fit Criterion|Generated QR-codes shall correspond to the DIN Standard and contain information in the following order: General Information, Technical Specification, Certificates and Patents|
 
-The main objective of this project is a server application, serving a nameplate generator with a REST API. The application will be build with JAVA and SPRING BOOT. The client shall access the REST API over HTTPS. Asset data will be provided by the user with the request to the API in JavaScript Object Notation (JSON) or as URL as referece to AAS data.
+## 5.1.5 FR.005 Nameplate generator <a name="REQ5"></a>
+|Requirement ID|FR.005|
+|----------------|-----------------------------|
+|Overview|It can create nameplates for the chosen asset.|
+|Originator|Customer|
+|Fit Criterion|Nameplates according to the DIN standard shall be generated out of the asset the user chose. It shall contain all the necessary information such as general Information, warning signs, certificates and a QR-code.|
 
-## 4.2 Architectural Model <a name="am"></a>
+## 5.1.6 FR.006 Error handling <a name="REQ6"></a>
+|Requirement ID|FR.006|
+|----------------|-----------------------------|
+|Overview|The system has sufficient error handling.|
+|Originator|Customer|
+|Fit Criterion|The application shall handle malformed input data gracefully. In case of malformed input data or other circumstances preventing the application to render a nameplate, it shall fail gracefully and return an appropriate error message to the user. It shall not stop working without a detailed error message.|
 
-```mermaid
-flowchart LR
-subgraph data layer
-		fetch[AAS requests]
-		end
-subgraph business layer
-		control[controller]
-		validator[input validation]
-		qr[qr code generation]
-		generator[nameplate generation]
-		end
-subgraph presentation layer
-	  api[REST api]
-	  end
-```
+## 5.2  Non-functional Requirements <a name="nfr"></a>
+## 5.2.1 NFR.001 User-friendly <a name="NREQ1"></a>
 
-*Figure 4.2:  Layered Architecture Diagram*
+|Requirement ID|NFR.001|
+|----------------|-----------------------------|
+|Overview|The application should be user-friendly, thus, a user with no experience with the interface shall be able to use it effortlessly.|
+|Originator|Customer|
+|Fit Criterion|An inexperienced user shall be able to understand the application interface in two minutes. The user shall be able to understand the layout format in less than 1 hour. Given a layout format and AAS data or a reference to AAS data, a user shall be able to request a nameplate in less than 10 Minutes|
 
-The layered architecture diagram illustrates the logical architecture which describe the technical processes based on the system objectives and the user’s requirements. The presentation layer is responsible for any interaction between the user and the software. It provides the REST API to provide access to the application and it's functionality. The business layer contains objects that execute the business processes. It is the result of the project’s objectives. To get the information needed by the business layer, the persistence layer contains the AAS-Server requests to fetch the needed AAS Data from an external AAS Server.
+## 5.2.2 NFR.002 Performance <a name="NREQ2"></a>
 
-## 5 System design <a name="sd"></a>
+|Requirement ID|NFR.002|
+|----------------|-----------------------------|
+|Overview|The software should maintain a high performance in terms of how data processing speed and nameplate generation. This also includes fetching AAS data from an external source if a reference is given|
+|Originator|Customer|
+|Fit Criterion|The standard request time will be no longer than 5 seconds. This time doesn't include network delay for both request and answer.|
 
-The following model 5.1 illustrates the technical architecture which outlines the implementation of the logical architecture. It provides a reference model for the implementation of the system in terms of components, classes and data storage. The figure is a class diagram of the system design. The diagram depicts the classes the system shall contain as well as their connections to each other. Components that only serve a design function are omitted from this diagram to not clutter it. Below the figure, a table containing the class name, a short description of its function is provided to further explain the diagram.
+## 5.2.3 NFR.003 Reliability<a name="NREQ3"></a>
 
-![image](https://user-images.githubusercontent.com/96543571/200066175-f46ee8fe-ff03-4f6c-9bd3-157c5dcb7db9.png)
+|Requirement ID|NFR.003|
+|----------------|-----------------------------|
+|Overview|The application needs to be reliable in terms of containing the right information. |
+|Originator|Customer|
+|Fit Criterion|The nameplates and QR-codes have to be generated according to the DIN standard. The information must belong to the chosen asset meaning there shall not be a false exchange of data regarding different assets.|
 
-*Figure 5.1: UI class diagram*
+## 5.2.4 NFR.004 Maintainability <a name="NREQ4"></a>
 
-|Class name|Description|Covered Requirements and Use Cases|
-|-----|--------------------|------------------------|---------------------|
-|App|The Root of the frontend. It shall contain all further elements of the frontend. Additionally, it shall contain the current state of the application|DNG.USER.001 User-friendly|
+|Requirement ID|NFR.004|
+|----------------|-----------------------------|
+|Overview|The website requires a high maintainability.|
+|Originator|Team|
+|Fit Criterion|Each team member shall be able to read and understand the code as well as knowing how to make changes. Additionally, developers not belonging to the team shall be able to do so as well after reading the code for five hours. |
 
+## 5.2.5 NFR.005 License <a name="NREQ5"></a>
 
-## 6 Product Perspective <a name="pp"></a>
+|Requirement ID|NFR.005|
+|----------------|-----------------------------|
+|Overview|The product is an open source software thus a license for publishing it is required.|
+|Originator|Team|
+|Fit Criterion|The product shall published under a license approved by the Open Source Initiative and will be added to GitHub.|
 
-## 6.1 User Interface <a name="ui"></a>
+## 6 UI sketches <a name="uis"></a>
 
-A REST interface providing controll over the application shall be provided. It shall be consistent in naming and parameters, making it mor usable. Needed Data shall be provided as input when needed. Output shall be in a common format. The interface shall follow the REST API spec and shall be describable as openAPI spec.
+A high fidelity prototype of the front end application has been designed using the tool Figma and can be found under the following link: [Figma Prototype](https://www.figma.com/proto/txYBDE6dJya51ZhB1Um5bT/UI_sketch?node-id=38%3A509&starting-point-node-id=38%3A509&scaling=scale-down)
 
-## 6.2 Hardware Interface <a name="hi"></a>
+The current illustration on the homepage is only a placeholder and will therefore be replaced with a nameplate later on. 
+At the top of the page there is a navigation bar containing a back button. Through the back button the user can navigate to the previous page. Furthermore, the home link leads to the home page. 
+After searching for a server by clicking on the magnifying glass the user is led to an asset list where they can search for an asset. When clicking on the last row the table expands and a scrolling function is activated. This is simply for sketch purposes since the table will be generated dynamically. 
 
-Since the application is accessible the internet, it requires the aptitude to connect to it. 
+## 7 Prototype <a name="prot"></a>
 
-## 6.3 Software Interface <a name="si"></a>
+This chapter is written based on the [User Manual](../User-Manual) in the GitHub Wiki and serves as a foundation for the implementation of the project as well as the prototype.
+As described in the previous chapter a [Figma Prototype](https://www.figma.com/proto/txYBDE6dJya51ZhB1Um5bT/UI_sketch?node-id=38%3A509&starting-point-node-id=38%3A509&scaling=scale-down) has been created for the UI concept, however, the design is an objective of the fourth semester. Therefore, the proof of concept shall mostly contain the functional aspects. 
+The application shall be a single page application, thus, the current web page is dynamically rewritten with new data so the user never switches to another page unless they click on a link to an external website. 
+The home page contains a navigation bar consisting of a back button that enables the user to return to the previous page. This is accomplished by using the "React Router" library . The library writes into the browser history, which allows for naviga-tion using the navigation buttons of the browser as well as buttons in the application itself. On the right side of the bar there shall be a home button, which directs the user to the start page and an about  button, that displays fur-ther information about the project including but not limited to license information. Lastly, there is a link to the GitHub project. Furthermore, the start page contains a search bar, where the user can enter a server address. By clicking on the button illustrated as a magnifying glass the application connects to the server with the given address. If the server with the address responds, the user shall be forwarded to a list of assets that the server contains. 
+The asset list is generated dynamically and shall therefore contain as many rows as assets exist on the server as well as one header row. If the list is too long to fit on the screen completely, a scrolling function is activated to enable the user to browse the list. Additionally, the user can search for the asset name in the search bar above the table. Next to the search bar the server address is be displayed to ensure easier navigation. 
+If the user clicks on a row, the page shall asynchronously load the information of the chosen asset as well as generate a nameplate with a QR-code. The user can click on the nameplate to view it in full screen. Furthermore, the user can click on the download buttons to download the nameplate in either SVG or PNG format to their device.
 
-The inftercase shall use SPRING BOOT as framwork. For additional functionality, libraries from the SPRING project shall be preferred. 
 
-## 6.4 Communication Interface <a name="ci"></a>
-
-The communication architecture abides the client-server model thus employing a REST-compliant web service. The system shall use the HTTP(S) for communication over the internet.
-
-## 7 Subsystem specification <a name="ss"></a>
-
-## 7.1 MOD01 REST api <a name="MOD01"></a>
-
-|Subsystem specification ID|MOD01|
-|-------------|--------------------|
-|System requirements covered|<p>FR.001</p> <p>FR.002</p> <p>FR.003 </p> <p>FR.006</p> <p>NFR.001</p> <p>NFR.002</p> <p>NFR.003</p> |
-|Service|The rest api provides the restpoints for generating nameplates with given AAS data. the parameters of the endpoints include all needed data to generate a template. Endpoints for transferring AAS data directly and with a reference to AAS data shall be included.|
-|Module documentation|[MOD01 Web Interface](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD01-Web-Interface)|
-
-## 7.2 MOD02 Data Acquisition <a name="MOD02"></a>
-
-|Subsystem specification ID|MOD02|
-|-------------|--------------------|
-|System requirements covered|<p>FR.003</p> <p>FR.006</p> <p>NFR.002</p> <p>NFR.003</p><p>NfR.004</p> |
-|Service|The application must request all asset data form an AAS-Server using its REST-API interface. The different datasets needed for the application to work are implemented in this module. On request the server sends more data than necessary to generate a digital nameplate. Therefore, the raw data from the server must be filtered and checked for completeness and errors to allow further processing in the generation of the nameplate and display of the data.|
-|Module documentation|[MOD02 Data Acquisition](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD02-Data-Acquisition)|
-
-## 7.3 MOD03 Nameplate generation <a name="MOD03"></a>
-
-|Subsystem specification ID|MOD03|
-|-------------|--------------------|
-|System requirements covered|<p>FR.003</p> <p>FR.004</p> <p>FR.005</p> <p>FR.006</p> <p>NFR.002</p> <p>NFR.003</p> <p>NFR.004</p> |
-|Service|It generates a nameplate corresponding to the DIN standard . It contains general Information, warning signs, certificates and a QR-code.|
-|Module documentation|[MOD03 Nameplate Generation](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD03-Nameplate-Generation)|
-
-## 8 Technical Concept <a name="tc"></a>
-
-## 8.1 REST  api<a name="spa"></a>
-
-The application shall provide a REST api. The endpoints of the api shall be stateless. With the same input, they shall provide the same output, independent of the application state.
-
-## 8.2 modularization <a name="cbd"></a>
-
-SPRING BOOT allows an application to be divided in multiple Modules. This shall be used to divide the application in independent modules with a specific use. The modules shall be loosely coupled, allowing replacement with out changes to other modules.
- 
-## 8.3 Deployment <a name="d"></a>
-
-The compiled project shall be hosted on a http(s) server, it does not require an extraordinary infrastructure except providing a Java Runtime Environment.
-
-## 8.4 Data validation <a name="dv"></a>
-
-The data is refined by structuring and filtering it. If a nameplate is generated while information is missing the user is notified about an incomplete nameplate.
-
-## 8.5 Exception handling <a name="eh"></a>
-
-To prevent errors by user input, user input is validated before it is processed. If an error occurs i.e., because the AAS-Server does not respond or the requested data contains errors, the user will be notified about the problem
-
-## 9 References <a name="ref"></a>
-
-[1] 	ISO25000, „ISO/IEC 25010,“ [Online]. Available: https://iso25000.com/index.php/en/iso-25000-standards/iso-25010. [ Accessed on 01.10.2022].\
-[2] 	DIN, „DIN VDE V 0170-100 VDE V 0170-100:2021-02 Digitales Typenschild - Teil 100: Digitale Produktkennzeichnung,“ 02. 2021. [Online]. Available: https://www.vde-verlag.de/normen/0100615/din-vde-v-0170-100-vde-v-0170-100-2021-02.html. [ Accessed on 01.10.2022].\
-[3] 	geeksforgeeks, „Introduction to Java,“ [Online]. Available: https://www.geeksforgeeks.org/introduction-to-java/. [Accessed on  20.010.2023].
-[4] spring, „Overview of Spring Framework,“ [Online]. Available: https://docs.spring.io/spring-framework/docs/5.0.0.RC2/spring-framework-reference/overview.html. [Accessed on  20.010.2023].
+## 8 Bug Fixes <a name="bf"></a>
+[BUG10: Images not loading properly](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/115)\
+[BUG20: Unreliable server selection and strange loading behaviour](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/123)
