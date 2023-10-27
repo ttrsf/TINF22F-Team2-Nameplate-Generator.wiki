@@ -127,7 +127,6 @@ subgraph data layer
 		fetch[AAS requests]
 		end
 subgraph business layer
-		control[controller]
 		validator[input validation]
 		qr[qr code generation]
 		generator[nameplate generation]
