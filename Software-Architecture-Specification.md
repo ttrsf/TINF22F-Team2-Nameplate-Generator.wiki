@@ -27,12 +27,12 @@
     - 6.3 [Software Interfaces](#si)
     - 6.4 [Communication Interface](#ci)
 7. [Subsystem specification](#ss)
-    - 7.1 [MOD01 Web interface](#71-mod01-web-interface-)
+    - 7.1 [MOD01 REST api](#71-mod01-web-interface-)
     - 7.2 [MOD02 Data Acquisition](#72-mod02-data-acquisition-)
     - 7.3 [MOD03 Nameplate generation](#73-mod03-nameplate-generation-)
 8. [Technical Concept](#tc)
-    - 8.1 [Single-page application](#spa)
-    - 8.2 [Component-based development](#cbd)
+    - 8.1 [REST api](#spa)
+    - 8.2 [Modularization](#cbd)
     - 8.3 [Deployment](#d)
     - 8.4 [Data validation](#dv)
     - 8.5 [Exception handling](#eh)
@@ -144,13 +144,17 @@ The layered architecture diagram illustrates the logical architecture which desc
 
 The following model 5.1 illustrates the technical architecture which outlines the implementation of the logical architecture. It provides a reference model for the implementation of the system in terms of components, classes and data storage. The figure is a class diagram of the system design. The diagram depicts the classes the system shall contain as well as their connections to each other. Components that only serve a design function are omitted from this diagram to not clutter it. Below the figure, a table containing the class name, a short description of its function is provided to further explain the diagram.
 
-![image](https://user-images.githubusercontent.com/96543571/200066175-f46ee8fe-ff03-4f6c-9bd3-157c5dcb7db9.png)
+![mermaid-diagram-2023-10-27-084542](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator/assets/63231858/0854e3ca-3fb7-4932-a854-eaba4d0c74bd)
 
 *Figure 5.1: UI class diagram*
 
-|Class name|Description|Covered Requirements and Use Cases|
-|-----|--------------------|------------------------|---------------------|
-|App|The Root of the frontend. It shall contain all further elements of the frontend. Additionally, it shall contain the current state of the application|DNG.USER.001 User-friendly|
+|Class name|Description|
+|-----|--------------------|------------------------|
+|Endpoints|The root of the application. It contains the methods responsible for receiving requests and sending the computed answers|
+|Formatchecker|checks the given input for errors and missing data. Is responsible for rejecting malformed requests|
+|AasFetcher|fetches AAS Data for a given reference. Used when the user request contains no AAS data, but a reference to AAS data|
+|NamePlateGenrator|renders a nameplate for given AAS data|
+|QRCodeGEnerator|renders a QR code for given AAS data| 
 
 
 ## 6 Product Perspective <a name="pp"></a>
@@ -203,7 +207,7 @@ The communication architecture abides the client-server model thus employing a R
 
 The application shall provide a REST api. The endpoints of the api shall be stateless. With the same input, they shall provide the same output, independent of the application state.
 
-## 8.2 modularization <a name="cbd"></a>
+## 8.2 Modularization <a name="cbd"></a>
 
 SPRING BOOT allows an application to be divided in multiple Modules. This shall be used to divide the application in independent modules with a specific use. The modules shall be loosely coupled, allowing replacement with out changes to other modules.
  
