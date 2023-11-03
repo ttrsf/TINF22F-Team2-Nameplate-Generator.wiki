@@ -16,7 +16,7 @@
     - 4.1 [Architectural Concept](#arc)
     - 4.2 [Architectural Model](#am)
 5. [System design](#sd)
-6. [Product Perspective](#pp)
+6. [Product Interfaces](#pp)
     - 6.1 [User Interfaces](#ui)
     - 6.2 [Hardware Interface](#hi)
     - 6.3 [Software Interfaces](#si)
@@ -114,7 +114,7 @@ The following model 5.1 illustrates the technical architecture which outlines th
 |NamePlateGenrator|renders a nameplate for given AAS data|
 |QRCodeGEnerator|renders a QR code for given AAS data| 
 
-## 6 Product Perspective <a name="pp"></a>
+## 6 Product Interfaces <a name="pp"></a>
 
 ## 6.1 User Interface <a name="ui"></a>
 
