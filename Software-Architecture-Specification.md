@@ -12,11 +12,6 @@
 3. [System Overview](#so)
     - 3.1 [System Environment](#sye)
     - 3.2 [Software Environment](#soe)
-    - 3.3 [Quality Attributes](#qa)
-        * 3.3.1 [Maintainability](#ma)
-        * 3.3.2 [Performance](#pe)
-        * 3.3.3 [Compatibility](#co)
-        * 3.3.4 [Reliability](#re)
 4. [Architecture](#ar)
     - 4.1 [Architectural Concept](#arc)
     - 4.2 [Architectural Model](#am)
@@ -58,43 +53,6 @@ The application shall be implemented as server application. Services are Provide
 The application shall be developed with the programming Language JAVA and the framework SRPING BOOT.\
 JAVA is a programming Language developed primaraly by Oracle. It follows the write once, run everywhere principle, therefore needing an execution environment, called Java Virtual Machine (JVM). JVMs are available from multiple vendors, both paid and open source versions.[3]\
 SPRING BOOT is a open source framwork for JAVA, maintained by VMware Tanzu. It consists of multiple Modules, providing specific features most common used in JAVA applications, for Example Dependency Injection. SPRING BOOT is tailored on building server applications providing services with a HTTPS interface.[4]
-
-## 3.3 Quality Attributes <a name="qa"></a>
-
-![image](https://user-images.githubusercontent.com/96543571/200065988-093f5547-bb61-4ef3-bbbe-8630680f0a55.png)
-
-*Figure 3.1 Software Product Quality Model*
-
-
-## 3.3.1 Maintainability <a name="ma"></a>
-
-This attribute describes how efficiently the software can be modified for its improvement or adaptation.
-
-**Modularity**: How well the system is broken into discrete compartments to reduce complexity and ensure minimal impacts on other components, when changing one. This aspect can be facilitated by disintegrating the main objective into smaller subgoals, thus separating the system into subsystems.
-
-**Modifiability**: Describes the degree to which a product or system can be effectively and efficiently modified without causing defects or decreasing the product quality. By creating modules, the code for the subsystems shall be a separate entity. Additionally, the code shall be divided into multiple classes hence changing one class shall have a minimal effect on other classes.
-
-**Testability**: Describes how well test criteria can be established and applied to determine whether they were met.
-
-## 3.3.2 Performance <a name="pe"></a>
-
-Moving on to the next characteristic which represents the product’s performance relative to the amount of resources applied under predefined conditions.
-
-**Time behaviour**: The latency, meaning the time spent responding to an event, for instance the average resonse time that should be well below seven seconds.
-
-## 3.3.3 Compatibility <a name="co"></a>
-
-The quality goal compatibility describes the degree to which the system can exchange information with the AAS-Server and the interaction with different execution environments and hardware. Meaning the applications interface should be usable from a mutlitue of clients .
-
-**Interoperability**: Defines the degree of two or more systems exchanging information and using said information, e.g. generating nameplates and QR-codes based on the asset data acquired through the REST-API from the AAS-server.
-
-## 3.3.4 Reliability <a name="re"></a>
- 
-Moreover, the criterion reliability defines the ability of the system to continue operating under predefined conditions for a specified period of time.
-
-**Maturity**: It describes how well the software meets standards and requirements during regular operation.
-
-**Availability**: This characteristic outlines whether the user can access the application that should be available at any given time.
 
 ## 4 Architecture <a name="ar"></a>
 
