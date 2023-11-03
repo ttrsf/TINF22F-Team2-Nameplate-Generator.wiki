@@ -156,7 +156,6 @@ The following model 5.1 illustrates the technical architecture which outlines th
 |NamePlateGenrator|renders a nameplate for given AAS data|
 |QRCodeGEnerator|renders a QR code for given AAS data| 
 
-
 ## 6 Product Perspective <a name="pp"></a>
 
 ## 6.1 User Interface <a name="ui"></a>
