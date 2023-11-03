@@ -149,7 +149,7 @@ The following model 5.1 illustrates the technical architecture which outlines th
 *Figure 5.1: UI class diagram*
 
 |Class name|Description|
-|-----|--------------------|------------------------|
+|-----|--------------------|
 |Endpoints|The root of the application. It contains the methods responsible for receiving requests and sending the computed answers|
 |Formatchecker|checks the given input for errors and missing data. Is responsible for rejecting malformed requests|
 |AasFetcher|fetches AAS Data for a given reference. Used when the user request contains no AAS data, but a reference to AAS data|
