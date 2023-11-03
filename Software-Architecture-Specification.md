@@ -18,7 +18,6 @@
 5. [System design](#sd)
 6. [Product Interfaces](#pp)
     - 6.1 [User Interfaces](#ui)
-    - 6.2 [Hardware Interface](#hi)
     - 6.3 [Software Interfaces](#si)
     - 6.4 [Communication Interface](#ci)
 7. [Subsystem specification](#ss)
@@ -120,17 +119,14 @@ The following model 5.1 illustrates the technical architecture which outlines th
 
 A REST interface providing controll over the application shall be provided. It shall be consistent in naming and parameters, making it mor usable. Needed Data shall be provided as input when needed. Output shall be in a common format. The interface shall follow the REST API spec and shall be describable as openAPI spec.
 
-## 6.2 Hardware Interface <a name="hi"></a>
-
-Since the application is accessible the internet, it requires the aptitude to connect to it. 
-
 ## 6.3 Software Interface <a name="si"></a>
 
-The inftercase shall use SPRING BOOT as framwork. For additional functionality, libraries from the SPRING project shall be preferred. 
+The application shall developed SPRING BOOT as framework. For additional functionality, libraries from the SPRING project shall be preferred.\
+Interfaces between modules shall be designed as public Methods providing the functionality of the module. In the case of a circular dependency between modules, a interface must be introduced to reverse the dependency and enforce decoupling of modules. Auxiliary Methods must be used to keep Methods short and abstract functionality. Auxiliary Methods must not be accessible from other modules.
 
 ## 6.4 Communication Interface <a name="ci"></a>
 
-The communication architecture abides the client-server model thus employing a REST-compliant web service. The system shall use the HTTP(S) for communication over the internet.
+The communication architecture abides the client-server model thus employing a REST-compliant web service. The system shall use HTTP(S) for communication.
 
 ## 7 Subsystem specification <a name="ss"></a>
 
@@ -166,15 +162,15 @@ The application shall provide a REST api. The endpoints of the api shall be stat
 
 ## 8.2 Modularization <a name="cbd"></a>
 
-SPRING BOOT allows an application to be divided in multiple Modules. This shall be used to divide the application in independent modules with a specific use. The modules shall be loosely coupled, allowing replacement with out changes to other modules.
+JAVA allows an application to be divided in multiple Modules. This shall be used to divide the application in independent modules with a specific use. The modules shall be loosely coupled, allowing replacement with out changes to other modules. Circular dependencies must be resolved as described in the interface chapter. To enforce modularization and loose coupling, Modules must hide internal details and must only provide general Methods to other Modules.
  
 ## 8.3 Deployment <a name="d"></a>
 
-The compiled project shall be hosted on a http(s) server, it does not require an extraordinary infrastructure except providing a Java Runtime Environment.
+The compiled project shall be hosted on a http(s) server, providing a Java Runtime Environment.
 
 ## 8.4 Data validation <a name="dv"></a>
 
-The data is refined by structuring and filtering it. If a nameplate is generated while information is missing the user is notified about an incomplete nameplate.
+The data is refined by structuring and filtering it. If a nameplate is generated while information is missing the user is notified about an incomplete nameplate. Data Validation must check received data for completeness and possible errors. Data validation shall provide a boolean result, marking received data as usable or not usable for further processing.
 
 ## 8.5 Exception handling <a name="eh"></a>
 
