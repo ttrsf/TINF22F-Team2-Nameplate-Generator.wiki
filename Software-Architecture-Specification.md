@@ -4,6 +4,7 @@
 |Version|Date|Author|Comment|
 |-----|-----------|------------|---------------------|
 |1.0|20.10.2023|Simon Luz|Initialize and create a first draft of the SAS|
+|1.1|03.11.2023|Simon Luz|add details and remove unnecessary sections|
 
 
 ## Table of contents
