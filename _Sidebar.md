@@ -6,7 +6,7 @@
 * Documentation
     * [Software Architecture Specification](Software-Architecture-Specification)
     * Module Documentation
-        * [MOD01 Web Interface](MOD01-Web-Interface)
+        * [MOD01 Web Interface](MOD01-REST-Api)
         * [MOD02 Data Acquisition](MOD02-Data-Acquisition)
         * [MOD03 Nameplate Generation](MOD03-Nameplate-Generation)
 * System Testing
