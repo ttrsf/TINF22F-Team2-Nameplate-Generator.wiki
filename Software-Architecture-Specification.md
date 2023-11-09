@@ -50,9 +50,8 @@ The application shall be implemented as server application. Services are Provide
 
 ## 3.2 Software Environment <a name="soe"></a>
 
-The application shall be developed with the programming Language JAVA and the framework SRPING BOOT.\
-JAVA is a programming Language developed primaraly by Oracle. It follows the write once, run everywhere principle, therefore needing an execution environment, called Java Virtual Machine (JVM). JVMs are available from multiple vendors, both paid and open source versions.[3]\
-SPRING BOOT is a open source framwork for JAVA, maintained by VMware Tanzu. It consists of multiple Modules, providing specific features most common used in JAVA applications, for Example Dependency Injection. SPRING BOOT is tailored on building server applications providing services with a HTTPS interface.[4]
+The application shall be developed with the programming Language JAVASCRIPT and the framework NODEJS.\
+\
 
 ## 4 Architecture <a name="ar"></a>
 
@@ -75,7 +74,7 @@ cli --HTTPS--> app
 
 *Figure 4.1: Client Model Deployment Diagram*
 
-The main objective of this project is a server application, serving a nameplate generator with a REST API. The application will be build with JAVA and SPRING BOOT. The client shall access the REST API over HTTPS. Asset data will be provided by the user with the request to the API in JavaScript Object Notation (JSON) or as URL as referece to AAS data.
+The main objective of this project is a server application, serving a nameplate generator with a REST API. The application will be build with JAVASCRIPT and NODEJS. The client shall access the REST API over HTTPS. Asset data will be provided by the user with the request to the API in JavaScript Object Notation (JSON) or as URL as referece to AAS data.
 
 ## 4.2 Architectural Model <a name="am"></a>
 
@@ -163,11 +162,11 @@ The application shall provide a REST api. The endpoints of the api shall be stat
 
 ## 8.2 Modularization <a name="cbd"></a>
 
-JAVA allows an application to be divided in multiple Modules. This shall be used to divide the application in independent modules with a specific use. The modules shall be loosely coupled, allowing replacement with out changes to other modules. Circular dependencies must be resolved as described in the interface chapter. To enforce modularization and loose coupling, Modules must hide internal details and must only provide general Methods to other Modules.
+JAVASCRIPT allows an application to be divided in multiple Modules. This shall be used to divide the application in independent modules with a specific use. The modules shall be loosely coupled, allowing replacement with out changes to other modules. Circular dependencies must be resolved as described in the interface chapter. To enforce modularization and loose coupling, Modules must hide internal details and must only provide general Methods to other Modules.
  
 ## 8.3 Deployment <a name="d"></a>
 
-The compiled project shall be hosted on a http(s) server, providing a Java Runtime Environment.
+The compiled project shall be hosted on a http(s) server, providing a JAVASCRIPT Runtime Environment.
 
 ## 8.4 Data validation <a name="dv"></a>
 
