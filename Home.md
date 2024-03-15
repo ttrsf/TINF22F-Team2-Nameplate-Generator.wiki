@@ -11,9 +11,8 @@ The goal of this project is to create a nameplate generator for an Asset Adminis
 
 ## Design and Software development by
 
-* Adrian Khairi
-* Mika Kuge
-* Maris Koch
-* Sophie Kirschner 
-* Janin Ahlemeyer
-* Erika Zhang
+* Florian Dörr
+* Tristan Kopp
+* Robin Ernst
+* Simon Luz
+* Thomas Ekhardt
