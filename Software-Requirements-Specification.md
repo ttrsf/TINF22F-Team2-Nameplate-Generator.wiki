@@ -4,6 +4,7 @@
 |-----|-----------|------------|---------------------|
 |1.0|13.10.2023|Tristan Kopp |first version|
 |1.1|17.10.2023|Tristan Kopp |changed NFR|
+|1.2|12.04.2024|Tristan Kopp |removed wrong FR|
 
 
 ## Table of contents
@@ -24,11 +25,10 @@
 5. [System Requirements](#sr)
     - 5.1 [Functional Requirements](#fr)
         * 5.1.1 [FR.001 Application type](#REQ1)
-        * 5.1.2 [FR.002 Widely adapted format for application interface](#REQ2)
-        * 5.1.3 [FR.003 Data for nameplate generaton](#REQ3)
-        * 5.1.4 [FR.004 QR-code generator](#REQ4)
-        * 5.1.5 [FR.005 Nameplate generator](#REQ5)
-        * 5.1.6 [FR.006 Error handling](#REQ6)
+        * 5.1.2 [FR.003 Data for nameplate generaton](#REQ2)
+        * 5.1.3 [FR.004 QR-code generator](#REQ3)
+        * 5.1.4 [FR.005 Nameplate generator](#REQ4)
+        * 5.1.5 [FR.006 Error handling](#REQ5)
     - 5.2 [Non-functional Requirements](#nfr)
         * 5.2.1 [NFR.001 User-friendly](#NREQ1)
         * 5.2.2 [NFR.002 Performance](#NREQ2)
@@ -116,36 +116,29 @@ The requirements shall be described using a requirement number, an overview desc
 |Originator|Customer|
 |Fit Criterion|The application shall compile on Linux on windows. It shall run on Linux and Windows. The application interface should be testable with automated tests.|
 
-## 5.1.2 FR.002 Widely adapted format for application interface <a name="REQ2"></a>
+## 5.1.2 FR.002 Data source for nameplate generation <a name="REQ2"></a>
 |Requirement ID|FR.002|
-|----------------|-----------------------------|
-|Overview|The interface is built on a widely adopted format. It shall be language independent. The interface should not limit the choice of clients. It shall be accessible by a wide range of clients.|
-|Originator|Customer|
-|Fit Criterion|The interface shall not require a specific language or client. Client libraries for the chosen interface format should be available an major platforms and programming languages.|
-
-## 5.1.3 FR.003 Data source for nameplate generation <a name="REQ3"></a>
-|Requirement ID|FR.003|
 |----------------|-----------------------------|
 |Overview|The application shall use AAS data for nameplate generation. The user shall be able to choose how AAS data is provided. It shall be possible to provide AAS data directly as input or provide a reference to AAS data. When a reference to AAS data is given, the application shall use the referenced AAS data for nameplate generation|
 |Originator|Customer|
 |Fit Criterion|Generated output shall not differ if AAS data is provided directly or via a reference. It shall contain only data from given AAS data|
 
-## 5.1.4 FR.004 QR-Code generator <a name="REQ4"></a>
-|Requirement ID|FR.004|
+## 5.1.3 FR.003 QR-Code generator <a name="REQ3"></a>
+|Requirement ID|FR.003|
 |----------------|-----------------------------|
 |Overview|The application is able to generate QR-codes for the nameplates.|
 |Originator|Customer|
 |Fit Criterion|Generated QR-codes shall correspond to the DIN Standard and contain information in the following order: General Information, Technical Specification, Certificates and Patents|
 
-## 5.1.5 FR.005 Nameplate generator <a name="REQ5"></a>
-|Requirement ID|FR.005|
+## 5.1.4 FR.004 Nameplate generator <a name="REQ4"></a>
+|Requirement ID|FR.004|
 |----------------|-----------------------------|
 |Overview|It can create nameplates for the chosen asset.|
 |Originator|Customer|
 |Fit Criterion|Nameplates according to the DIN standard shall be generated out of the asset the user chose. It shall contain all the necessary information such as general Information, warning signs, certificates and a QR-code.|
 
-## 5.1.6 FR.006 Error handling <a name="REQ6"></a>
-|Requirement ID|FR.006|
+## 5.1.5 FR.005 Error handling <a name="REQ5"></a>
+|Requirement ID|FR.005|
 |----------------|-----------------------------|
 |Overview|The system has sufficient error handling.|
 |Originator|Customer|
