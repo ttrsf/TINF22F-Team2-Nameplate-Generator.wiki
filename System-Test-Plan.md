@@ -167,6 +167,101 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tbody>
 </table>
 
+### 5.2. Testsuit <TS.DSI: Data Source Integration>
+
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 11%" />
+<col style="width: 31%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="4">Test case</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC.DSI.001&gt;</td>
+</tr>
+<tr class="even">
+<td colspan="2">Name:</td>
+<td colspan="2">Nameplate Generation with AAS Data Reference</td>
+</tr>
+<tr class="odd">
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">FR.002</td>
+</tr>
+<tr class="even">
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>Test nameplate generation using a reference to AAS data.</em></p>
+</tr>
+<tr class="odd">
+<td colspan="4">Test steps</td>
+</tr>
+<tr class="even">
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td colspan="2">Provide a reference to AAS data as input to the application.</td>
+<td>Nameplates are generated accurately using the referenced AAS data.</td>
+</tr>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 11%" />
+<col style="width: 31%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="4">Test case</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC.DSI.002&gt;</td>
+</tr>
+<tr class="even">
+<td colspan="2">Name:</td>
+<td colspan="2">Nameplate Generation with Direct AAS Data Input</td>
+</tr>
+<tr class="odd">
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">FR.002</td>
+</tr>
+<tr class="even">
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>Test nameplate generation using AAS data provided directly.</em></p>
+</tr>
+<tr class="odd">
+<td colspan="4">Test steps</td>
+</tr>
+<tr class="even">
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td colspan="2">Provide AAS data directly as input to the application</td>
+<td>Nameplates are generated accurately using the provided AAS data.</td>
+</tr>
+</tr>
+</tbody>
+</table>
+
 
 ## 6. Test Reporting:
 - Document test results, including passed and failed tests, along with any error messages or issues encountered.
