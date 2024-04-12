@@ -4,10 +4,9 @@
 The objective of this test plan is to thoroughly test all functions in all JavaScript files using unit tests, ensuring that each function works as expected and meets the specified requirements.
 
 ## 2. Test Environment:
-- Programming Language: JavaScript
-- Test Framework: Jest
-- IDE/Text Editor: Preferred development environment
-- Version Control: Git
+- A Running Windows PC
+- A Running Linux PC
+- Postman installed on the environments
 
 ## 3. Test Strategy:
 - **Test Coverage:** Aim to achieve as close to 100% test coverage as possible by writing tests for all functions.
