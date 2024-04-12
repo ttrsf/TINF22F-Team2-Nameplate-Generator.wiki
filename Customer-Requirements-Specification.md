@@ -6,7 +6,7 @@
 |1.1|13.10.2023|Simon Luz|fix difference between toc and headings|
 |1.2|13.10.2023|Simon Luz|review CRS|
 |1.3|13.10.2023|Simon Luz|add requirement for application type|
-
+|1.4|12.04.2024|Tristan Kopp|removed wrong FR|
 
 ## Table of contents
 1. [Scope](#scope)
@@ -17,11 +17,10 @@
 4. [User Requirements](#requirements)
     - 4.1 [Functional Requirements](#fr)
         * 4.1.1 [FR.001 application type](#fr01)
-        * 4.1.2 [FR.001 Widely adapted format for application interface](#fr02)
-        * 4.1.3 [FR.002 data for nameplate generation](#fr03)
-        * 4.1.4 [FR.003 QR-code generator](#fr04)
-        * 4.1.5 [FR.004 Nameplate generator](#fr05)
-        * 4.1.6 [FR.005 Error handling](#fr06)
+        * 4.1.2 [FR.002 data for nameplate generation](#fr02)
+        * 4.1.3 [FR.003 QR-code generator](#fr03)
+        * 4.1.4 [FR.004 Nameplate generator](#fr04)
+        * 4.1.5 [FR.005 Error handling](#fr05)
     - 4.2 [Non-functional Requirements](#nfr)
         * 4.2.1 [NFR.001 User-friendly](#nfr01)
         * 4.2.2 [NFR.002 Performance](#nfr02)
@@ -76,37 +75,30 @@ Requirements are described with ID and Overview, enabling the developing team to
 |Overview|The application shall be developed as server application. It should be usable on all common OS. The application shall provide a machine readable interface.|
 |Fit criterion|the application shall compile on Linux on windows. It shall run on Linux and Windows. The application interface should be testable with automated tests.|
 
-## 4.1.2 FR.002 Widely adapted format for application interface <a name="fr02"></a>
+## 4.1.2 FR.002 data source for nameplate generation <a name="fr02"></a>
 
 |Requirement ID|FR.002|
-|----------------|-----------------------------|
-|Overview|The interface is built on a widely adopted format. It shall be language independent. The interface should not limit the choice of clients. It shall be accessible by a wide range of clients.|
-|Fit criterion|The interface shall not require a specific language or client. Client libraries for the chosen interface format should be available an major platforms and programming languages.|
-
-## 4.1.3 FR.003 data source for nameplate generation <a name="fr03"></a>
-
-|Requirement ID|FR.003|
 |--------------|------|
 |Overview|The application shall use AAS data for nameplate generation. The user shall be able to choose how AAS data is provided. It shall be possible to provide AAS data directly as input or provide a reference to AAS data. When a reference to AAS data is given, the application shall use the referenced AAS data for nameplate generation|
 |Fit Criterion|Generated output shall not differ if AAS data is provided directly or via a reference. It shall contain only data from given AAS data|
 
-## 4.1.4 FR.003 QR-code generator <a name="fr04"></a>
+## 4.1.3 FR.003 QR-code generator <a name="fr03"></a>
 
-|Requirement ID|FR.004|
+|Requirement ID|FR.003|
 |----------------|-----------------------------|
 |Overview|The application is able to generate QR-codes for the nameplates.|
 |Fit Criterion| Generated QR-codes shall correspond to the DIN Standard and contain information in the following order: General Information, Technical Specification, Certificates and Patents.|
 
-## 4.1.6 FR.005 Nameplate generator <a name="fr05"></a>
+## 4.1.4 FR.004 Nameplate generator <a name="fr04"></a>
 
-|Requirement ID|FR.005|
+|Requirement ID|FR.004|
 |----------------|-----------------------------|
 |Overview|It can create nameplates for the chosen asset.|
 |Fit criterion|Nameplates according to the DIN standard shall be generated out of the asset the user chose. It shall contain all the necessary information such as general Information, warning signs, certificates and a QR-code.|
 
-## 4.1.6 FR.006 Error handling <a name="fr06"></a>
+## 4.1.5 FR.005 Error handling <a name="fr05"></a>
 
-|Requirement ID|FR.006|
+|Requirement ID|FR.005|
 |----------------|-----------------------------|
 |Overview|The system has sufficient error handling.|
 |Fit Criterion|The application shall handle malformed input data gracefully. In case of malformed input data or other circumstances preventing the application to render a nameplate, it shall fail gracefully and return an appropriate error message to the user. It shall not stop working without a detailed error message.|
