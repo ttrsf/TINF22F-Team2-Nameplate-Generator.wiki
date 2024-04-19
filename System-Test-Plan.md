@@ -34,7 +34,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <tr class="odd">
 <td>FR.001</td>
 <td>Running server on Linux and Windows</td>
-<td>2</td>
+<td>5</td>
 <td><p>TC.NP.001.F</p>
 <p>TC.NP.002.F</p></td>
 </tr>
@@ -56,14 +56,14 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <tr class="even">
 <td>FR.004</td>
 <td>Nameplate generator</td>
-<td>1</td>
+<td>3</td>
 <td><p>TC.NAV.001.F</p>
 <p>TC.NAV.002.F</p></td>
 </tr>
 <tr class="odd">
 <td>FR.005</td>
 <td>Error handling</td>
-<td>5</td>
+<td>2</td>
 <td><p>TC.NP.001.F</p>
 <p>TC.NP.002.F</p></td>
 </tr>
