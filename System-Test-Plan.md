@@ -179,9 +179,30 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <td>Expected result</td>
 </tr>
 <tr class="odd">
+<tr class="odd">
 <td>1</td>
-<td colspan="2">Run server on a Windows environment</td>
-<td>The server runs without errors on Windows</td>
+<td colspan="2">Clone this Github Repository on a local Windows environment.</td>
+<td>Github Repository shoud be on the Windows environment.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td colspan="2">Open console</td>
+<td>Console should be open</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td colspan="2">Navigate in the console to the 'SERVER' folder of the repository with the cd command</td>
+<td>console should be navigated to the 'SERVER' folder of the repository</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td colspan="2">Run the following command 'npm install'</td>
+<td>Node packages of the server should be installed</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td colspan="2">Run the following command 'npm start'</td>
+<td>Node server should be started and listen on port 8080</td>
 </tr>
 </tr>
 </tbody>
