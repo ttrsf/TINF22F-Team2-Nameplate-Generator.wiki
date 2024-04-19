@@ -132,11 +132,6 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <td>Node packages of the server should be installed</td>
 </tr>
 <tr class="odd">
-<td>4</td>
-<td colspan="2">Run the following command 'npm install'</td>
-<td>Node packages of the server should be installed</td>
-</tr>
-<tr class="even">
 <td>5</td>
 <td colspan="2">Run the following command 'npm start'</td>
 <td>Node server should be started and listen on port 8080</td>
