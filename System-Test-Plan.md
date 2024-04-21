@@ -237,7 +237,89 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="even">
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>Verifying the functionality of the REST API to create a nameplate from an AAS server reference.</em></p>
+<td colspan="2"><p><em>Verifying the functionality of the REST API to create a nameplate from an AAS server reference. This test uses the reference links from TD01.</em></p>
+</tr>
+<tr class="odd">
+<td colspan="4">Test steps</td>
+</tr>
+<tr class="even">
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td colspan="2">Open Postman.</td>
+<td>Postman should be open.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td colspan="2">Click on 'REST API basics'</td>
+<td>The REST API page of Postman should be displayed.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td colspan="2">Click on 'Post data'</td>
+<td>Post request page should be displayed.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:8080/NameplateGenerateByReference'</td>
+<td>The URL of the REST API should be in the URL textfield.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td colspan="2">Navigate to the 'body' of the post request and select 'raw'.</td>
+<td>The body of the post request should be displayed.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td colspan="2">Type the test data in the body.</td>
+<td>Test data should be in the body of the post request.</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td colspan="2">Click on 'Send'.</td>
+<td>The response should be displayed.</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td colspan="2">Compare the response with the expected result of the test data.</td>
+<td>The response should be the same as the expected result of the test data.</td>
+</tr>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 11%" />
+<col style="width: 31%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="4">Test case</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC.DSI.002&gt;</td>
+</tr>
+<tr class="even">
+<td colspan="2">Name:</td>
+<td colspan="2">Nameplate Generation with Direct AAS Data Input</td>
+</tr>
+<tr class="odd">
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">FR.002</td>
+</tr>
+<tr class="even">
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>Verifying the functionality of the REST API to create a nameplate from an AAS JSON object. This test uses the JSONs from TD02.</em></p>
 </tr>
 <tr class="odd">
 <td colspan="4">Test steps</td>
@@ -274,60 +356,18 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="even">
 <td>6</td>
-<td colspan="2">Type the reference links of TD01 in the body.</td>
-<td>Testdata should be in the body of the post request.</td>
+<td colspan="2">Type the test data in the body.</td>
+<td>Test data should be in the body of the post request.</td>
 </tr>
 <tr class="odd">
 <td>7</td>
 <td colspan="2">Click on 'Send'.</td>
 <td>The response should be displayed.</td>
 </tr>
-</tr>
-</tbody>
-</table>
-
-
-<table>
-<colgroup>
-<col style="width: 10%" />
-<col style="width: 11%" />
-<col style="width: 31%" />
-<col style="width: 46%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th colspan="4">Test case</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td colspan="2">ID:</td>
-<td colspan="2">&lt;TC.DSI.002&gt;</td>
-</tr>
 <tr class="even">
-<td colspan="2">Name:</td>
-<td colspan="2">Nameplate Generation with Direct AAS Data Input</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Req. -ID:</td>
-<td colspan="2">FR.002</td>
-</tr>
-<tr class="even">
-<td colspan="2">Description:</td>
-<td colspan="2"><p><em>Test nameplate generation using AAS data provided directly.</em></p>
-</tr>
-<tr class="odd">
-<td colspan="4">Test steps</td>
-</tr>
-<tr class="even">
-<td>Step</td>
-<td colspan="2">Action</td>
-<td>Expected result</td>
-</tr>
-<tr class="odd">
-<td>1</td>
-<td colspan="2">Provide AAS data directly as input to the application</td>
-<td>Nameplates are generated accurately using the provided AAS data.</td>
+<td>7</td>
+<td colspan="2">Compare the response with the expected result of the test data.</td>
+<td>The response should be the same as the expected result of the test data.</td>
 </tr>
 </tr>
 </tbody>
