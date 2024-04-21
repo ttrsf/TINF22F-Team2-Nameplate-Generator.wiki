@@ -255,7 +255,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <tr class="even">
 <td>2</td>
 <td colspan="2">Click on 'REST API basics'</td>
-<td>The REST API page of Postman souhld be displayed.</td>
+<td>The REST API page of Postman should be displayed.</td>
 </tr>
 <tr class="odd">
 <td>3</td>
