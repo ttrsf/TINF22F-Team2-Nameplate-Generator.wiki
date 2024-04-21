@@ -249,8 +249,38 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="odd">
 <td>1</td>
-<td colspan="2">Provide a reference to AAS data as input to the application.</td>
-<td>Nameplates are generated accurately using the referenced AAS data.</td>
+<td colspan="2">Open Postman.</td>
+<td>Postman should be open.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td colspan="2">Click on 'REST API basics'</td>
+<td>The REST API page of Postman souhld be displayed.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td colspan="2">Click on 'Post data'</td>
+<td>Post request page should be displayed.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:8080/NameplateGenerateByData'</td>
+<td>The URL of the REST API should be in the URL textfield.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td colspan="2">Navigate to the 'body' of the post request and select 'raw'.</td>
+<td>The body of the post request should be displayed.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td colspan="2">Type the reference links of TD01 in the body.</td>
+<td>Testdata should be in the body of the post request.</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td colspan="2">Click on 'Send'.</td>
+<td>The response should be displayed.</td>
 </tr>
 </tr>
 </tbody>
