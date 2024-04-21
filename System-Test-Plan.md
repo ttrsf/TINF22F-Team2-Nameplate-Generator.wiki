@@ -237,7 +237,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="even">
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>Test nameplate generation using a reference to AAS data.</em></p>
+<td colspan="2"><p><em>Verifying the functionality of the REST API to create a nameplate from an AAS server reference.</em></p>
 </tr>
 <tr class="odd">
 <td colspan="4">Test steps</td>
