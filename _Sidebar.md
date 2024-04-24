@@ -9,6 +9,7 @@
         * [MOD01 Web Interface](MOD01-REST-Api)
         * [MOD02 Data Acquisition](MOD02-Data-Acquisition)
         * [MOD03 Nameplate Generation](MOD03-Nameplate-Generation)
+        * [MOD04 Application Programming Interface](MOD04-Application-Programming-Interface)
 * System Testing
     * [System Test Plan](System-Test-Plan)
     * [System Test Report](System-Test-Report)
