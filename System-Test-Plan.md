@@ -378,16 +378,6 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 - Document test results, including passed and failed tests, along with any error messages or issues encountered.
 - Maintain a record of test coverage metrics to track the code covered by tests.
 
-## 7. Test Maintenance:
-- Regularly review and update existing tests to accommodate changes in code or requirements.
-- Add new tests for any new functions or features added to the codebase.
-
-## 8. Test Schedule:
-- Scheduled test runs: Run full test suite weekly to ensure ongoing code quality.
-
-## 9. Responsibilities:
-- Tester: Write unit tests for the functions. Review test results, report any failures or issues, and work with developers to resolve them.
-
-## 10. Risks and Mitigation:
+## 7. Risks and Mitigation:
 - Risk: Incomplete or inadequate test coverage may result in undiscovered bugs or regressions.
   Mitigation: Prioritize writing tests for critical or high-risk functions and aim for comprehensive test coverage over time.
