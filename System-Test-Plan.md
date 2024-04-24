@@ -283,7 +283,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <td>The response should be displayed.</td>
 </tr>
 <tr class="even">
-<td>7</td>
+<td>8</td>
 <td colspan="2">Compare the response with the expected result of the test data.</td>
 <td>The response should be the same as the expected result of the test data.</td>
 </tr>
@@ -365,7 +365,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <td>The response should be displayed.</td>
 </tr>
 <tr class="even">
-<td>7</td>
+<td>8</td>
 <td colspan="2">Compare the response with the expected result of the test data.</td>
 <td>The response should be the same as the expected result of the test data.</td>
 </tr>
