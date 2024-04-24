@@ -70,9 +70,9 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tbody>
 </table>
 
-## 5. Test Suits:
+## 5. Test Suites:
 
-### 5.1. Testsuit <TS.APPF: Application Functionality>
+### 5.1. Testsuite <TS.APPF: Application Functionality>
 
 <table>
 <colgroup>
@@ -208,7 +208,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tbody>
 </table>
 
-### 5.2. Testsuit <TS.DSI: Data Source Integration>
+### 5.2. Testsuite <TS.DSI: Data Source Integration>
 
 <table>
 <colgroup>
@@ -374,7 +374,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </table>
 
 
-### 5.2. Testsuit <TS.DSI: Data Source Integration>
+### 5.3. Testsuite <TS.QRG: QR Code Generator>
 
 <table>
 <colgroup>
@@ -391,11 +391,11 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 <tbody>
 <tr class="odd">
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC.DSI.001&gt;</td>
+<td colspan="2">&lt;TC.QRG.001&gt;</td>
 </tr>
 <tr class="even">
 <td colspan="2">Name:</td>
-<td colspan="2">Nameplate Generation with AAS Data Reference</td>
+<td colspan="2">QR Code Generation</td>
 </tr>
 <tr class="odd">
 <td colspan="2">Req. -ID:</td>
@@ -403,7 +403,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="even">
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>Verifying the functionality of the REST API to create a nameplate from an AAS server reference. This test uses the reference links from TD01.</em></p>
+<td colspan="2"><p><em>Verifying the functionality to create a QR Code from a String.</em></p>
 </tr>
 <tr class="odd">
 <td colspan="4">Test steps</td>
@@ -415,43 +415,18 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="odd">
 <td>1</td>
-<td colspan="2">Open Postman.</td>
-<td>Postman should be open.</td>
+<td colspan="2">Open any browser.</td>
+<td>A browser should be open.</td>
 </tr>
 <tr class="even">
 <td>2</td>
-<td colspan="2">Click on 'REST API basics'</td>
-<td>The REST API page of Postman should be displayed.</td>
+<td colspan="2">Type following link in the url textfield. 'tinf-nameplate.ddns.net/testQrCode'</td>
+<td>Website with QR Code should be displayed.</td>
 </tr>
 <tr class="odd">
 <td>3</td>
-<td colspan="2">Click on 'Post data'</td>
-<td>Post request page should be displayed.</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:8080/NameplateGenerateByReference'</td>
-<td>The URL of the REST API should be in the URL textfield.</td>
-</tr>
-<tr class="odd">
-<td>5</td>
-<td colspan="2">Navigate to the 'body' of the post request and select 'raw'.</td>
-<td>The body of the post request should be displayed.</td>
-</tr>
-<tr class="even">
-<td>6</td>
-<td colspan="2">Type the test data in the body.</td>
-<td>Test data should be in the body of the post request.</td>
-</tr>
-<tr class="odd">
-<td>7</td>
-<td colspan="2">Click on 'Send'.</td>
-<td>The response should be displayed.</td>
-</tr>
-<tr class="even">
-<td>8</td>
-<td colspan="2">Compare the response with the expected result of the test data.</td>
-<td>The response should be the same as the expected result of the test data.</td>
+<td colspan="2">Scan QR Code with smartphone camera.</td>
+<td>The smartphone should scan the following text 'Test QR Code!'</td>
 </tr>
 </tr>
 </tbody>
