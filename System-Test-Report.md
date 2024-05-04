@@ -343,7 +343,7 @@ The following software are used in addition to client-specific software.
 </tr>
 <tr class="odd">
 <td colspan="2">Req. -ID:</td>
-<td colspan="3">FR.002</td>
+<td colspan="3">FR.002, FR.005</td>
 </tr>
 <tr class="even">
 <td colspan="2">Description:</td>
@@ -421,6 +421,205 @@ The following software are used in addition to client-specific software.
 <tr class="header">
 <th colspan="1">Test data:</th>
 <th colspan="3">TD.001</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td colspan="1">Dataset</td>
+<td colspan="1">JSON</td>
+<td colspan="1">Expected result</td>
+<td colspan="1">Actual result</td>
+</tr>
+<tr class="even">
+<td colspan="1">01</td>
+<td colspan="1">{
+    "idShort": "Norgren_B84G_4GK_AP3_RME",
+    "id": "https://www.norgren.com/ids/aas/4DEF2ED7",
+    "num": 0,
+    "Nameplate": {
+        "idShort": "Nameplate",
+        "id": "www.example.com/ids/sm/7002_0231_5022_3368",
+        "semanticId": "https://admin-shell.io/zvei/nameplate/1/0/Nameplate",
+        "ManufacturerName": "Norgren GmbH",
+        "ManufacturerProductFamily": "Excelon Plus",
+        "ManufacturerProductDesignation": "Filterregler, G3/8, 40µm, 0,3-10bar, automatische Entleerung",
+        "OrderCode": "B84G-4GK-AP3-RME",
+        "Address": {
+            "Department": "Kontakt zu Norgren",
+            "Street": "Bruckstr. 93",
+            "ZipCode": "46519",
+            "City_Town": "Alpen",
+            "State_County": "Nordrhein Westfalen",
+            "VATNumber": "DE191308280",
+            "AddressOfAdditionalLink": "www.norgren.com",
+            "Phone": {
+                "TelephoneNumber": "+49 (0) 2802 49 0"
+            }
+        }
+    }
+}</td>
+<td colspan="1">Status: 200 OK</td>
+<td colspan="1">Status: 200 OK</td>
+</tr>
+<tr class="odd">
+<td colspan="1">02</td>
+<td colspan="1">{ "idShort": "Norgren_B84G_4GK_AP3_RME", "id": "https://www.norgren.com/ids/aas/4DEF2ED7", "num": 0, "Nameplate": { "idShort": "Nameplate", "id": "www.example.com/ids/sm/7002_0231_5022_3368", "semanticId" "https://admin-shell.io/zvei/nameplate/1/0/Nameplate", "ManufacturerName": "Norgren GmbH", "ManufacturerProductFamily": "Excelon Plus", "ManufacturerProductDesignation": "Filterregler, G3/8, 40µm, 0,3-10bar, automatische Entleerung", "OrderCode": "B84G-4GK-AP3-RME", "Address": { "Department": "Kontakt zu Norgren", "Street": "Bruckstr. 93", "ZipCode": "46519", "City_Town": "Alpen", "State_County": "Nordrhein Westfalen", "VATNumber": "DE191308280", "AddressOfAdditionalLink": "www.norgren.com", "Phone": { "TelephoneNumber": "+49 (0) 2802 49 0" } } } }</td>
+<td colspan="1">Status: 400 Bad Request</td>
+<td colspan="1">Status: 400 Bad Request</td>
+</tr>
+<tr class="odd">
+<td colspan="1">03</td>
+<td colspan="1">{
+    "idShort": "Norgren_B84G_4GK_AP3_RME",
+    "num": 0,
+    "Nameplate": {
+        "idShort": "Nameplate",
+        "id": "www.example.com/ids/sm/7002_0231_5022_3368",
+        "semanticId": "https://admin-shell.io/zvei/nameplate/1/0/Nameplate",
+        "ManufacturerName": "Norgren GmbH",
+        "ManufacturerProductFamily": "Excelon Plus",
+        "ManufacturerProductDesignation": "Filterregler, G3/8, 40µm, 0,3-10bar, automatische Entleerung",
+        "OrderCode": "B84G-4GK-AP3-RME",
+        "Address": {
+            "Department": "Kontakt zu Norgren",
+            "Street": "Bruckstr. 93",
+            "ZipCode": "46519",
+            "City_Town": "Alpen",
+            "State_County": "Nordrhein Westfalen",
+            "VATNumber": "DE191308280",
+            "AddressOfAdditionalLink": "www.norgren.com",
+            "Phone": {
+                "TelephoneNumber": "+49 (0) 2802 49 0"
+            }
+        }
+    }
+}</td>
+<td colspan="1">Status: 500 Internal Server Error</td>
+<td colspan="1">Status: 500 Internal Server Error</td>
+</tr>
+<tr class="odd odd">
+<td colspan="4"></td>
+<td></td>
+</tr>
+<tr class="even even">
+<td colspan="1">Tester</td>
+<td colspan="3">Thomas Ekhardt</td>
+</tr>
+<tr class="odd odd">
+<td colspan="1">Date</td>
+<td colspan="3">04.05.2024</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
+## 5.2 Results of \<TC.DSI.002>: Nameplate Generation with AAS Data Reference
+
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 11%" />
+<col style="width: 18%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="4">Test case</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td colspan="2">ID:</td>
+<td colspan="3">&lt;TC.DSI.002&gt;</td>
+</tr>
+<tr class="even">
+<td colspan="2">Name:</td>
+<td colspan="3">Nameplate Generation with AAS Data Reference</td>
+</tr>
+<tr class="odd">
+<td colspan="2">Req. -ID:</td>
+<td colspan="3">FR.002, FR.005</td>
+</tr>
+<tr class="even">
+<td colspan="2">Description:</td>
+<td colspan="3"><p><em>Verifying the functionality of the REST API to create a nameplate from an AAS server reference. This test uses the reference links from TD02.</em></p>
+</tr>
+<tr class="odd">
+<td colspan="5">Test steps</td>
+</tr>
+<tr class="even">
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td>
+<td>Actual result</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td colspan="2">Open Postman.</td>
+<td>Postman should be open.</td>
+<td>Postman is open.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td colspan="2">Click on 'REST API basics'</td>
+<td>The REST API page of Postman should be displayed.</td>
+<td>The REST API page of Postman is displayed.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td colspan="2">Click on 'Post data'</td>
+<td>Post request page should be displayed.</td>
+<td>Post request page is displayed.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:54321/NameplateGenerateByReference'</td>
+<td>The URL of the REST API should be in the URL textfield.</td>
+<td>The URL of the REST API is in the URL textfield.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td colspan="2">Navigate to the 'body' of the post request and select 'raw'.</td>
+<td>The body of the post request should be displayed.</td>
+<td>The body of the post request is displayed.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td colspan="2">Type the test data in the body.</td>
+<td>Test data should be in the body of the post request.</td>
+<td>Test data is in the body of the post request.</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td colspan="2">Click on 'Send'.</td>
+<td>The response should be displayed.</td>
+<td>The response is displayed.</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td colspan="2">Compare the response with the expected result of the test data.</td>
+<td>The response should be the same as the expected result of the test data.</td>
+<td>The response is the same as the expected result of the test data.</td>
+</tr>
+</tr>
+</tbody>
+</table>
+
+<table style="97%">
+<colgroup>
+<col style="10%">
+<col style="50%">
+<col style="20%">
+<col style="20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="1">Test data:</th>
+<th colspan="3">TD.002</th>
 </tr>
 </thead>
 <tbody>
