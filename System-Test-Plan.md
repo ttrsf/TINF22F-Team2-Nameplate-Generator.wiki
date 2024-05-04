@@ -27,7 +27,7 @@
                 <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Thomas Ekhardt</span></p>
             </td>
             <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
-                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Initialized the STR and created a first version&nbsp;</span></p>
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Initialized the STP and created a first version&nbsp;</span></p>
             </td>
         </tr>
     </tbody>
