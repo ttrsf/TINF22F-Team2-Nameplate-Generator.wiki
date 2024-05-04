@@ -1,3 +1,38 @@
+## Version Control
+
+<table style="border: none;width:509.25pt;margin-left:-29.0pt;border-collapse:collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 64.2pt;border: 1pt solid black;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Version</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: 1pt solid black;border-right: 1pt solid black;border-bottom: 1pt solid black;border-image: initial;border-left: none;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Date</span></p>
+            </td>
+            <td style="width: 78pt;border-top: 1pt solid black;border-right: 1pt solid black;border-bottom: 1pt solid black;border-image: initial;border-left: none;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Author&nbsp;</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: 1pt solid black;border-right: 1pt solid black;border-bottom: 1pt solid black;border-image: initial;border-left: none;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Comment</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">1.0</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">04.05.2024</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Thomas Ekhardt</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Initialized the STR and created a first version&nbsp;</span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
 # System Test Plan
 
 ## 1. Objective:
