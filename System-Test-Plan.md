@@ -253,7 +253,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="odd">
 <td>5</td>
-<td colspan="2">Run the following commands 'cd src/' and then 'node index.js'</td>
+<td colspan="2">Run the following command 'node src/index.js'</td>
 <td>Node server should be started and listen on port 8080</td>
 </tr>
 </tr>
