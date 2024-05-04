@@ -14,7 +14,75 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 - **Test Prioritization:** The priority of requirements is scaled from 0 to 5. While 5 represents necessary requirements, issues with 0 may be neglected.
 - **Test Isolation:** Ensure that tests are isolated and independent of each other to avoid dependencies between tests.
 
-## 4. In Scope
+## 4. Test Data
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 11%" />
+<col style="width: 31%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="4">Test case</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC.APPF.001&gt;</td>
+</tr>
+<tr class="even">
+<td colspan="2">Name:</td>
+<td colspan="2">Run server on Linux</td>
+</tr>
+<tr class="odd">
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">FR.001</td>
+</tr>
+<tr class="even">
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>Verify that the server run successfully on Linux.</em></p>
+</tr>
+<tr class="odd">
+<td colspan="4">Test steps</td>
+</tr>
+<tr class="even">
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td colspan="2">Clone this Github Repository on a local Linux environment.</td>
+<td>Github Repository shoud be on the Linux environment.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td colspan="2">Open console</td>
+<td>Console should be open</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td colspan="2">Navigate in the console to the 'SERVER' folder of the repository with the cd command</td>
+<td>console should be navigated to the 'SERVER' folder of the repository</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td colspan="2">Run the following command 'npm install'</td>
+<td>Node packages of the server should be installed</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td colspan="2">Run the following command 'npm start'</td>
+<td>Node server should be started and listen on port 8080</td>
+</tr>
+</tr>
+</tbody>
+</table>
+
+
+## 5. In Scope
 <table>
 <colgroup>
 <col style="width: 22%" />
@@ -70,9 +138,9 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tbody>
 </table>
 
-## 5. Test Suites:
+## 6. Test Suites:
 
-### 5.1. Testsuite <TS.APPF: Application Functionality>
+### 6.1. Testsuite <TS.APPF: Application Functionality>
 
 <table>
 <colgroup>
@@ -208,7 +276,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tbody>
 </table>
 
-### 5.2. Testsuite <TS.DSI: Data Source Integration>
+### 6.2. Testsuite <TS.DSI: Data Source Integration>
 
 <table>
 <colgroup>
@@ -374,7 +442,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </table>
 
 
-### 5.3. Testsuite <TS.QRG: QR Code Generator>
+### 6.3. Testsuite <TS.QRG: QR Code Generator>
 
 <table>
 <colgroup>
@@ -432,10 +500,10 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tbody>
 </table>
 
-## 6. Test Reporting:
+## 7. Test Reporting:
 - Document test results, including passed and failed tests, along with any error messages or issues encountered.
 - Maintain a record of test coverage metrics to track the code covered by tests.
 
-## 7. Risks and Mitigation:
+## 8. Risks and Mitigation:
 - Risk: Incomplete or inadequate test coverage may result in undiscovered bugs or regressions.
   Mitigation: Prioritize writing tests for critical or high-risk functions and aim for comprehensive test coverage over time.
