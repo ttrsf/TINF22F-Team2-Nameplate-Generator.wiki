@@ -374,7 +374,7 @@ The following software are used in addition to client-specific software.
 <thead>
 <tr class="header">
 <th colspan="1">Test data:</th>
-<th colspan="2">TD.001</th>
+<th colspan="3">TD.001</th>
 </tr>
 </thead>
 <tbody>
@@ -451,8 +451,6 @@ The following software are used in addition to client-specific software.
 <td colspan="1">Status: 500 Internal Server Error</td>
 <td colspan="1">Status: 500 Internal Server Error</td>
 </tr>
-</tbody>
-</table>
 <tr class="odd odd">
 <td colspan="4"></td>
 <td></td>
