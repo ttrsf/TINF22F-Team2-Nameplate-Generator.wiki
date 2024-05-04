@@ -162,19 +162,33 @@ The following software are used in addition to client-specific software.
 </tr>
 <tr class="odd odd">
 <td>1</td>
-<td colspan="2">Go to project’s GitHub</td>
-<td>Display project’s GitHub page</td>
-<td>Display project’s GitHub page</td>
+<td colspan="2">Open WSL on Windows</td>
+<td>Linux console should be opened</td>
+<td>Linux console is open</td>
 </tr>
 <tr class="even even">
 <td>2</td>
-<td colspan="2"><p>Click on the Link for the Digital Nameplate Generator in the</p>
-<p>ReadMe file</p></td>
-<td>Display home page; no connection to the Internet or a misconfigured network lead to no access</td>
-<td>Display home page; no connection to the Internet or a misconfigured network lead to no access</td>
+<td colspan="2"><p>Clone Repository with 'git clone https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator.git'</p></td>
+<td>Github Repository should be cloned</td>
+<td>Github Repository is cloned</td>
 </tr>
-<tr class="odd odd">
-<td colspan="5"></td>
+<tr class="odd">
+<td>3</td>
+<td colspan="2"><p>Navigate in the console to the 'SERVER' folder of the repository with the cd command</p></td>
+<td>console should be navigated to the 'SERVER' folder of the repository</td>
+<td>console is navigated to the 'SERVER' folder of the repository</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td colspan="2"><p>Run the following command 'npm install'</p></td>
+<td>Node packages of the server should be installed</td>
+<td>Node packages of the server have been installed</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td colspan="2"><p>Run the following command 'node src/index.js'</p></td>
+<td>Node server should be started and listen on port 8080</td>
+<td>Node server has been started and listen on port 8080</td>
 </tr>
 </tbody>
 </table>
