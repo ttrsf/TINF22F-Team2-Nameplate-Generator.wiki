@@ -382,7 +382,7 @@ The following software are used in addition to client-specific software.
 <td colspan="1">Dataset</td>
 <td colspan="1">JSON</td>
 <td colspan="1">Expected result</td>
-<td colspan="1">ActualExpected result</td>
+<td colspan="1">Actual result</td>
 </tr>
 <tr class="even">
 <td colspan="1">01</td>
