@@ -233,13 +233,13 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="odd">
 <td>1</td>
-<td colspan="2">Clone this Github Repository on a local Linux environment.</td>
-<td>Github Repository shoud be on the Linux environment.</td>
+<td colspan="2">Open WSL on Windows</td>
+<td>Linux console should be opened</td>
 </tr>
 <tr class="even">
 <td>2</td>
-<td colspan="2">Open console</td>
-<td>Console should be open</td>
+<td colspan="2">Cloe Repository with 'git clone https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator.git'</td>
+<td>Github Repository should be cloned</td>
 </tr>
 <tr class="odd">
 <td>3</td>
