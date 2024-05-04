@@ -33,8 +33,6 @@
     </tbody>
 </table>
 
-# System Test Plan
-
 ## 1. Objective:
 The objective of this test plan is to thoroughly test all functions in all JavaScript files using unit tests, ensuring that each function works as expected and meets the specified requirements.
 
