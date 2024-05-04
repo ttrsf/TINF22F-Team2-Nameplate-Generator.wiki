@@ -182,7 +182,7 @@ The following software are used in addition to client-specific software.
 <td>4</td>
 <td colspan="2"><p>Run the following command 'npm install'</p></td>
 <td>Node packages of the server should be installed</td>
-<td>Node packages of the server have been installed</td>
+<td>Node packages of the server has been installed</td>
 </tr>
 <tr class="odd">
 <td>5</td>
@@ -193,242 +193,85 @@ The following software are used in addition to client-specific software.
 </tbody>
 </table>
 
+## 4.2 Results of \<TC.APPF.002>: Run server on Windows
+
 <table style="width:97%;">
 <colgroup>
 <col style="width: 10%" />
-<col style="width: 12%" />
-<col style="width: 0%" />
-<col style="width: 19%" />
-<col style="width: 17%" />
-<col style="width: 18%" />
-<col style="width: 12%" />
-<col style="width: 9%" />
-</colgroup>
-<thead>
-<tr class="header header">
-<th>Test data:</th>
-<th colspan="7">TD.001</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd odd">
-<td>Dataset</td>
-<td>Device</td>
-<td colspan="2">IP address</td>
-<td><p>Default</p>
-<p>gateway</p></td>
-<td>Net mask</td>
-<td>Expected result</td>
-<td>Actual result</td>
-</tr>
-<tr class="even even">
-<td>01</td>
-<td>Windows</td>
-<td colspan="2">192.168.0.254</td>
-<td>192.168.0.1</td>
-<td>192.168.0.1</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="odd odd">
-<td>02</td>
-<td>Mac</td>
-<td colspan="2">192.168.0.254</td>
-<td>192.168.0.1</td>
-<td>192.168.0.1</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="even even">
-<td>03</td>
-<td>IPhone</td>
-<td colspan="2">192.168.0.254</td>
-<td>192.168.0.1</td>
-<td>192.168.0.1</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="odd odd">
-<td>04</td>
-<td>Windows</td>
-<td colspan="2">192.168.0.254</td>
-<td>192.168.0.0</td>
-<td>192.168.0.1</td>
-<td>FAIL</td>
-<td>FAIL</td>
-</tr>
-<tr class="even even">
-<td>05</td>
-<td>Mac</td>
-<td colspan="2">192.168.0.254</td>
-<td>192.168.0.0</td>
-<td>192.168.0.1</td>
-<td>FAIL</td>
-<td>FAIL</td>
-</tr>
-<tr class="odd odd">
-<td>06</td>
-<td>IPhone</td>
-<td colspan="2">192.168.0.254</td>
-<td>192.168.0.0</td>
-<td>192.168.0.1</td>
-<td>FAIL</td>
-<td>FAIL</td>
-</tr>
-<tr class="even even">
-<td colspan="8"></td>
-</tr>
-<tr class="odd odd">
-<td colspan="3">Tester</td>
-<td colspan="5">Janin Ahlemeyer</td>
-</tr>
-<tr class="even even">
-<td colspan="3">Date</td>
-<td colspan="5">03.05.2023</td>
-</tr>
-<tr class="odd odd">
-<td colspan="3">Testcase Result</td>
-<td colspan="5">PASS</td>
-</tr>
-</tbody>
-</table>
-
-<table style="width:97%;">
-<colgroup>
-<col style="width: 14%" />
-<col style="width: 9%" />
-<col style="width: 16%" />
-<col style="width: 18%" />
-<col style="width: 17%" />
-<col style="width: 12%" />
 <col style="width: 11%" />
+<col style="width: 18%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
 </colgroup>
 <thead>
 <tr class="header header">
-<th>Test data:</th>
-<th colspan="6">TD.002</th>
+<th colspan="5">Test case</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd odd">
-<td>Dataset</td>
-<td colspan="2">Browser</td>
-<td>Screen size</td>
-<td><p>Operating</p>
-<p>system</p></td>
+<td colspan="2">ID:</td>
+<td colspan="3">&lt;TC.APPF.002&gt;</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Name:</td>
+<td colspan="3">Run server on Windows</td>
+</tr>
+<tr class="odd odd">
+<td colspan="2">Req. -ID:</td>
+<td colspan="3">FR.001</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Description:</td>
+<td colspan="3"><p><em>Verify that the server run successfully on Windows.</em></p>
+<p><em>The test set up consists of a computer, which has a Linux subsystem.</em></p></td>
+</tr>
+<tr class="odd odd">
+<td colspan="5">Test steps</td>
+</tr>
+<tr class="even even">
+<td>Step</td>
+<td colspan="2">Action</td>
 <td>Expected result</td>
 <td>Actual result</td>
 </tr>
-<tr class="even even">
-<td>01</td>
-<td colspan="2">Google Chrome 111.0</td>
-<td>1920 x 1080</td>
-<td>Windows 10</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
 <tr class="odd odd">
-<td>02</td>
-<td colspan="2">Google Chrome 111.0</td>
-<td>3840 x 2160</td>
-<td>Windows 10</td>
-<td>PASS</td>
-<td>PASS</td>
+<td>1</td>
+<td colspan="2">Clone this Github Repository on a local Windows environment.</td>
+<td>Github Repository shoud be on the Windows environment.</td>
+<td>Github Repository is on the Windows environment.</td>
 </tr>
 <tr class="even even">
-<td>03</td>
-<td colspan="2">Google Chrome 111.0</td>
-<td>3088 x 1440</td>
-<td>macOS</td>
-<td>PASS</td>
-<td>PASS</td>
+<td>2</td>
+<td colspan="2"><p>Open console</p></td>
+<td>Console should be open</td>
+<td>Console is open</td>
 </tr>
-<tr class="odd odd">
-<td>04</td>
-<td colspan="2">Microsoft Edge 110.0</td>
-<td>1920 x 1080</td>
-<td>Windows 10</td>
-<td>PASS</td>
-<td>PASS</td>
+<tr class="odd">
+<td>3</td>
+<td colspan="2"><p>Navigate in the console to the 'SERVER' folder of the repository with the cd command</p></td>
+<td>console should be navigated to the 'SERVER' folder of the repository</td>
+<td>console is navigated to the 'SERVER' folder of the repository</td>
 </tr>
-<tr class="even even">
-<td>05</td>
-<td colspan="2">Microsoft Edge 110.0</td>
-<td>3840 x 2160</td>
-<td>Windows 10</td>
-<td>PASS</td>
-<td>PASS</td>
+<tr class="even">
+<td>4</td>
+<td colspan="2"><p>Run the following command 'npm install'</p></td>
+<td>Node packages of the server should be installed</td>
+<td>Node packages of the server has been installed</td>
 </tr>
-<tr class="odd odd">
-<td>06</td>
-<td colspan="2">Microsoft Edge 110.0</td>
-<td>3088 x 1440</td>
-<td>macOS</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="even even">
-<td>07</td>
-<td colspan="2">Firefox 111.0</td>
-<td>1920 x 1080</td>
-<td>macOS</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="odd odd">
-<td>08</td>
-<td colspan="2">Firefox 111.0</td>
-<td>3840 x 2160</td>
-<td>macOS</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="even even">
-<td>09</td>
-<td colspan="2">Firefox 111.0</td>
-<td>3088 x 1440</td>
-<td>Windows 10</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="odd odd">
-<td>10</td>
-<td colspan="2">Safari 16.1</td>
-<td>1920 x 1080</td>
-<td>macOS</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="even even">
-<td>11</td>
-<td colspan="2">Safari 16.1</td>
-<td>2340 x 1080</td>
-<td>iOS</td>
-<td>PASS</td>
-<td>PASS</td>
-</tr>
-<tr class="odd odd">
-<td colspan="6"></td>
-<td></td>
-</tr>
-<tr class="even even">
-<td colspan="2">Tester</td>
-<td colspan="5">Janin Ahlemeyer</td>
-</tr>
-<tr class="odd odd">
-<td colspan="2">Date</td>
-<td colspan="5">03.05.2023</td>
-</tr>
-<tr class="even even">
-<td colspan="2">Testcase Result</td>
-<td colspan="5">PASS</td>
+<tr class="odd">
+<td>5</td>
+<td colspan="2"><p>Run the following command 'node src/index.js'</p></td>
+<td>Node server should be started and listen on port 8080</td>
+<td>Node server has been started and listen on port 8080</td>
 </tr>
 </tbody>
 </table>
 
-# 6 Results of Testsuite \<TS.CON: Connect to AAS-Server>
 
-## 6.1 Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar
+# 5 Results of Testsuite \<TS.DSI: Data Source Integration>
+
+## 5.1 Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar
 
 <table style="width:97%;">
 <colgroup>
