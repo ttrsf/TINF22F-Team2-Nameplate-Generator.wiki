@@ -108,6 +108,8 @@ application.
 
 The following software are used in addition to client-specific software.
 
+-   WSL (Windows Subsystem for Linux)
+
 -   Postman V.11.0.6
 
 -   Microsoft Edge 114.0
