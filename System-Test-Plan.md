@@ -17,66 +17,85 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 ## 4. Test Data
 <table>
 <colgroup>
-<col style="width: 10%" />
-<col style="width: 11%" />
-<col style="width: 31%" />
-<col style="width: 46%" />
+<col>
+<col>
+<col>
 </colgroup>
 <thead>
 <tr class="header">
-<th colspan="4">Test case</th>
+<th colspan="1">Test data:</th>
+<th colspan="2">TD.001</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td colspan="2">ID:</td>
-<td colspan="2">&lt;TC.APPF.001&gt;</td>
+<td colspan="1">Dataset</td>
+<td colspan="1">JSON</td>
+<td colspan="1">Expected result</td>
 </tr>
 <tr class="even">
-<td colspan="2">Name:</td>
-<td colspan="2">Run server on Linux</td>
+<td colspan="1">01</td>
+<td colspan="1">{
+    "idShort": "Norgren_B84G_4GK_AP3_RME",
+    "id": "https://www.norgren.com/ids/aas/4DEF2ED7",
+    "num": 0,
+    "Nameplate": {
+        "idShort": "Nameplate",
+        "id": "www.example.com/ids/sm/7002_0231_5022_3368",
+        "semanticId": "https://admin-shell.io/zvei/nameplate/1/0/Nameplate",
+        "ManufacturerName": "Norgren GmbH",
+        "ManufacturerProductFamily": "Excelon Plus",
+        "ManufacturerProductDesignation": "Filterregler, G3/8, 40µm, 0,3-10bar, automatische Entleerung",
+        "OrderCode": "B84G-4GK-AP3-RME",
+        "Address": {
+            "Department": "Kontakt zu Norgren",
+            "Street": "Bruckstr. 93",
+            "ZipCode": "46519",
+            "City_Town": "Alpen",
+            "State_County": "Nordrhein Westfalen",
+            "VATNumber": "DE191308280",
+            "AddressOfAdditionalLink": "www.norgren.com",
+            "Phone": {
+                "TelephoneNumber": "+49 (0) 2802 49 0"
+            }
+        }
+    }
+}</td>
+<td colspan="1">Status: 200 OK</td>
 </tr>
 <tr class="odd">
-<td colspan="2">Req. -ID:</td>
-<td colspan="2">FR.001</td>
-</tr>
-<tr class="even">
-<td colspan="2">Description:</td>
-<td colspan="2"><p><em>Verify that the server run successfully on Linux.</em></p>
+<td colspan="1">02</td>
+<td colspan="1">{ "idShort": "Norgren_B84G_4GK_AP3_RME", "id": "https://www.norgren.com/ids/aas/4DEF2ED7", "num": 0, "Nameplate": { "idShort": "Nameplate", "id": "www.example.com/ids/sm/7002_0231_5022_3368", "semanticId" "https://admin-shell.io/zvei/nameplate/1/0/Nameplate", "ManufacturerName": "Norgren GmbH", "ManufacturerProductFamily": "Excelon Plus", "ManufacturerProductDesignation": "Filterregler, G3/8, 40µm, 0,3-10bar, automatische Entleerung", "OrderCode": "B84G-4GK-AP3-RME", "Address": { "Department": "Kontakt zu Norgren", "Street": "Bruckstr. 93", "ZipCode": "46519", "City_Town": "Alpen", "State_County": "Nordrhein Westfalen", "VATNumber": "DE191308280", "AddressOfAdditionalLink": "www.norgren.com", "Phone": { "TelephoneNumber": "+49 (0) 2802 49 0" } } } }</td>
+<td colspan="1">Status: 400 Bad Request</td>
 </tr>
 <tr class="odd">
-<td colspan="4">Test steps</td>
-</tr>
-<tr class="even">
-<td>Step</td>
-<td colspan="2">Action</td>
-<td>Expected result</td>
-</tr>
-<tr class="odd">
-<td>1</td>
-<td colspan="2">Clone this Github Repository on a local Linux environment.</td>
-<td>Github Repository shoud be on the Linux environment.</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td colspan="2">Open console</td>
-<td>Console should be open</td>
-</tr>
-<tr class="odd">
-<td>3</td>
-<td colspan="2">Navigate in the console to the 'SERVER' folder of the repository with the cd command</td>
-<td>console should be navigated to the 'SERVER' folder of the repository</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td colspan="2">Run the following command 'npm install'</td>
-<td>Node packages of the server should be installed</td>
-</tr>
-<tr class="odd">
-<td>5</td>
-<td colspan="2">Run the following command 'npm start'</td>
-<td>Node server should be started and listen on port 8080</td>
-</tr>
+<td colspan="1">03</td>
+<td colspan="1">{
+    "idShort": "Norgren_B84G_4GK_AP3_RME",
+    "num": 0,
+    "Nameplate": {
+        "idShort": "Nameplate",
+        "id": "www.example.com/ids/sm/7002_0231_5022_3368",
+        "semanticId": "https://admin-shell.io/zvei/nameplate/1/0/Nameplate",
+        "ManufacturerName": "Norgren GmbH",
+        "ManufacturerProductFamily": "Excelon Plus",
+        "ManufacturerProductDesignation": "Filterregler, G3/8, 40µm, 0,3-10bar, automatische Entleerung",
+        "OrderCode": "B84G-4GK-AP3-RME",
+        "Address": {
+            "Department": "Kontakt zu Norgren",
+            "Street": "Bruckstr. 93",
+            "ZipCode": "46519",
+            "City_Town": "Alpen",
+            "State_County": "Nordrhein Westfalen",
+            "VATNumber": "DE191308280",
+            "AddressOfAdditionalLink": "www.norgren.com",
+            "Phone": {
+                "TelephoneNumber": "+49 (0) 2802 49 0"
+            }
+        }
+    }
+}</td>
+<td colspan="1">Status: 500 Internal Server Error</td>
 </tr>
 </tbody>
 </table>
