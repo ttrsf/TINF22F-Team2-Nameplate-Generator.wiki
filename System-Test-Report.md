@@ -271,75 +271,95 @@ The following software are used in addition to client-specific software.
 
 # 5 Results of Testsuite \<TS.DSI: Data Source Integration>
 
-## 5.1 Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar
+## 5.1 Results of \<TC.DSI.001>: Nameplate Generation with Direct AAS Data Input
 
-<table style="width:97%;">
+<table>
 <colgroup>
 <col style="width: 10%" />
 <col style="width: 11%" />
-<col style="width: 7%" />
-<col style="width: 34%" />
-<col style="width: 35%" />
+<col style="width: 18%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
 </colgroup>
 <thead>
-<tr class="header header">
-<th colspan="5">Test case</th>
+<tr class="header">
+<th colspan="4">Test case</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd odd">
+<tr class="odd">
 <td colspan="2">ID:</td>
-<td colspan="3">&lt;TC.CON.001.F&gt;</td>
+<td colspan="3">&lt;TC.DSI.001&gt;</td>
 </tr>
-<tr class="even even">
+<tr class="even">
 <td colspan="2">Name:</td>
-<td colspan="3">Connect to AAS-Server via search bar</td>
+<td colspan="3">Nameplate Generation with Direct AAS Data Input</td>
 </tr>
-<tr class="odd odd">
+<tr class="odd">
 <td colspan="2">Req. -ID:</td>
-<td colspan="3">DNG.GUI.001; DNG.GUI.003; DNG.GUI.007</td>
+<td colspan="3">FR.002</td>
 </tr>
-<tr class="even even">
+<tr class="even">
 <td colspan="2">Description:</td>
-<td colspan="3"><p><em>The test case verifies the correct functionality of the search bar. It verifies the connection to AAS-Servers. Links missing https:\\ are not supported. The test case verifies compatibility with relevant browsers, screen sizes and operating systems.</em></p>
-<p><em>The test case uses the test data from table TD.002 and TD.003.</em></p>
-<p><em>The test set up consists of a computer, which is connected to the internet.</em></p></td>
+<td colspan="3"><p><em>Verifying the functionality of the REST API to create a nameplate from an AAS JSON object. This test uses the JSONs from TD01.</em></p>
 </tr>
-<tr class="odd odd">
+<tr class="odd">
 <td colspan="5">Test steps</td>
 </tr>
-<tr class="even even">
+<tr class="even">
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td>
 <td>Actual result</td>
 </tr>
-<tr class="odd odd">
+<tr class="odd">
 <td>1</td>
-<td colspan="2">Go to home page</td>
-<td>Display home page</td>
-<td>Display home page</td>
+<td colspan="2">Open Postman.</td>
+<td>Postman should be open.</td>
+<td>Postman is open.</td>
 </tr>
-<tr class="even even">
+<tr class="even">
 <td>2</td>
-<td colspan="2">Click on search bar</td>
-<td>Search bar is selected. A drop-down list of search suggestions is opened.</td>
-<td>Search bar is selected. A drop-down list of search suggestions is opened.</td>
+<td colspan="2">Click on 'REST API basics'</td>
+<td>The REST API page of Postman should be displayed.</td>
+<td>The REST API page of Postman is displayed.</td>
 </tr>
-<tr class="odd odd">
+<tr class="odd">
 <td>3</td>
-<td colspan="2">Enter a string into search bar</td>
-<td>For each character the suggestion of the drop-down list is filtered.</td>
-<td>For each character the suggestion of the drop-down list is filtered.</td>
+<td colspan="2">Click on 'Post data'</td>
+<td>Post request page should be displayed.</td>
+<td>Post request page is displayed.</td>
 </tr>
-<tr class="even even">
+<tr class="even">
 <td>4</td>
-<td colspan="2">Click on search button</td>
-<td>All assets from the server are loaded. The asset list is displayed; missing images are replaced with default image; invalid parameters produce the display of an error message.</td>
-<td>All assets from the server are loaded. The asset list is displayed; missing images are replaced with default image; invalid parameters produce the display of an error message.</td>
+<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:54321/NameplateGenerateByData'</td>
+<td>The URL of the REST API should be in the URL textfield.</td>
+<td>The URL of the REST API is in the URL textfield.</td>
 </tr>
-<tr class="odd odd">
-<td colspan="5"></td>
+<tr class="odd">
+<td>5</td>
+<td colspan="2">Navigate to the 'body' of the post request and select 'raw'.</td>
+<td>The body of the post request should be displayed.</td>
+<td>The body of the post request is displayed.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td colspan="2">Type the test data in the body.</td>
+<td>Test data should be in the body of the post request.</td>
+<td>Test data is in the body of the post request.</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td colspan="2">Click on 'Send'.</td>
+<td>The response should be displayed.</td>
+<td>The response is displayed.</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td colspan="2">Compare the response with the expected result of the test data.</td>
+<td>The response should be the same as the expected result of the test data.</td>
+<td>The response is the same as the expected result of the test data.</td>
+</tr>
 </tr>
 </tbody>
 </table>
