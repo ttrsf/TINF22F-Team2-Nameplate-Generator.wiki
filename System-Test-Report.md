@@ -343,7 +343,7 @@ The following software are used in addition to client-specific software.
 </tr>
 <tr class="odd">
 <td colspan="2">Req. -ID:</td>
-<td colspan="3">FR.002, FR.005</td>
+<td colspan="3">FR.002, FR.004, FR.005</td>
 </tr>
 <tr class="even">
 <td colspan="2">Description:</td>
@@ -542,7 +542,7 @@ The following software are used in addition to client-specific software.
 </tr>
 <tr class="odd">
 <td colspan="2">Req. -ID:</td>
-<td colspan="3">FR.002, FR.005</td>
+<td colspan="3">FR.002, FR.004, FR.005</td>
 </tr>
 <tr class="even">
 <td colspan="2">Description:</td>
