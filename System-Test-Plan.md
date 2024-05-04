@@ -264,7 +264,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="even">
 <td>4</td>
-<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:8080/NameplateGenerateByReference'</td>
+<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:54321/NameplateGenerateByReference'</td>
 <td>The URL of the REST API should be in the URL textfield.</td>
 </tr>
 <tr class="odd">
@@ -346,7 +346,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="even">
 <td>4</td>
-<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:8080/NameplateGenerateByData'</td>
+<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:54321/NameplateGenerateByData'</td>
 <td>The URL of the REST API should be in the URL textfield.</td>
 </tr>
 <tr class="odd">
