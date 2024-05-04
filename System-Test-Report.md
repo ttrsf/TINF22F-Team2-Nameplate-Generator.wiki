@@ -33,62 +33,6 @@
     </tbody>
 </table>
 
-## Table of Contents
-
-- [1. Scope 4](#1-scope)
-
-- [2. Reference Material 4](#2-reference-material)
-
-- [3. Definitions and Acronyms 4](#3-definitions-and-acronyms)
-
-- [4. Test Equipment 4](#4-test-equipment)
-
-- [5. Results of Testsuite \<TS.INST: Access via Link>
-5](#5-results-of-testsuite-tsinst-access-via-link)
-
-	- [5.1. Results of \<TC.INST.001.F>: Access front end on local machine
-5](#51-results-of-tcinst001f-access-front-end-on-local-machine)
-
-- [6. Results of Testsuite \<TS.CON: Connect to AAS-Server \>
-6](#6-results-of-testsuite-tscon-connect-to-aas-server)
-
-	- [6.1. Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar 6](#61-results-of-tccon001f-connect-to-aas-server-via-search-bar)
-
-	- [6.2. Results of \<TC.CON.002.F>: Connect to suggested AAS-Server via search bar 8](#62-results-of-tccon002f-connect-to-suggested-aas-server-via-search-bar)
-
-- [7. Results of Testsuite \<TS.NAV: Navigation \>
-10](#7-results-of-testsuite-tsnav-navigation)
-
-	- [7.1. Results of \<TC.NAV.001.F \>: Navigation bar
-10](#71-results-of-tcnav001f-navigation-bar)
-
-	- [7.2. Results of \<TC.NAV.002.F \>: Browser's navigation buttons
-12](#72-results-of-tcnav002f-browsers-navigation-buttons)
-
-- [8. Results of Testsuite \<TS.OV: Overview \>
-13](#8-results-of-testsuite-ts.ov-overview)
-
-	- [8.1. Results of \<TC.OV.001.F>: Choose asset of asset list
-13](#81-results-of-tcov001f-choose-asset-of-asset-list)
-
-- [9. Results of Testsuite \<TS.NP: Nameplate>
-16](#9-results-of-testsuite-tsnp-nameplate)
-
-	- [9.1. Results of \<TC.NP.001.F>: Download nameplate in SVG
-16](#91-results-of-tcnp001f-download-nameplate-in-svg)
-
-	- [9.2. Results of \<TC.NP.002.F>: Download nameplate in PNG
-17](#92-results-of-tcnp002f-download-nameplate-in-png)
-
-- [10. Results of Testsuite \<TS.PERF: Performance>
-19](#10-results-of-testsuite-tsperf-performance)
-
-	- [10.1. Results of \<TC.PERF.001.F>: Performant under expected or peak
-loads
-19](#101-results-of-tcperf001f-performant-under-expected-or-peak-loads)
-
-[11. Conclusion 21](#11-conclusion)
-
 # 1 Scope
 
 The System Test Report (STR) of the project "AAS Digital Nameplate
@@ -96,15 +40,7 @@ Generator" contains the details and results of the test cases defined in
 the System Test Plan (STP). It contains the test cases combined with
 their actual results from executing the test plan.
 
-# 2 Reference Material
-
-The sources cited below are utilized as a reference for this document.
-
--   TINF21C_STP_Team_2\_1v5
-
--   IEEE Standard 829-1998, Standard for Software Test Documentation
-
-# 3 Definitions and Acronyms
+# 2 Definitions and Acronyms
 
 **STP** System Test Plan
 
@@ -122,7 +58,7 @@ The sources cited below are utilized as a reference for this document.
 
 **API** Application programming interface
 
-# 4 Test Equipment
+# 3 Test Equipment
 
 It mentions the available hardware and software for testing the
 application.
@@ -153,7 +89,7 @@ application.
                 <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Computer</p>
             </td>
             <td style="width: 337.65pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>HP EliteBook 850 G7 Notebook&nbsp;<br>&nbsp;Operating system: Windows 10 Home 64</p>
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Windows PC&nbsp;<br>&nbsp;Operating system: Windows 11 Pro 64</p>
             </td>
         </tr>
         <tr>
@@ -161,21 +97,10 @@ application.
                 <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>02</p>
             </td>
             <td style="width: 77.95pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Computer</p>
-            </td>
-            <td style="width: 337.65pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>MacBook Pro 13&rdquo;<br>&nbsp;Operating system: MacOS</p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 35.2pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>03</p>
-            </td>
-            <td style="width: 77.95pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
                 <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Smartphone</p>
             </td>
             <td style="width: 337.65pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Galaxy S20 Ultra 5G</p>
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Google Pixel 6a</p>
             </td>
         </tr>
     </tbody>
@@ -183,15 +108,11 @@ application.
 
 The following software are used in addition to client-specific software.
 
--   Firefox 111.0
+-   Postman V.11.0.6
 
--   Microsoft Edge 110.0
-
--   Google Chrome 111.0
+-   Microsoft Edge 114.0
 
 -   Application Camera to scan the QR code
-
--   Application Clock to measure time
 
 # 5 Results of Testsuite \<TS.INST: Access via Link>
 
