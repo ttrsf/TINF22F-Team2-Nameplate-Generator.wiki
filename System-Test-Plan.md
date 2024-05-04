@@ -353,7 +353,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="odd">
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">FR.002, FR.005</td>
+<td colspan="2">FR.002, FR.004, FR.005</td>
 </tr>
 <tr class="even">
 <td colspan="2">Description:</td>
