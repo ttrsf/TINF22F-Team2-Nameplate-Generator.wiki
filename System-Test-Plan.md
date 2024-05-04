@@ -238,7 +238,7 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tr>
 <tr class="even">
 <td>2</td>
-<td colspan="2">Cloe Repository with 'git clone https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator.git'</td>
+<td colspan="2">Clone Repository with 'git clone https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator.git'</td>
 <td>Github Repository should be cloned</td>
 </tr>
 <tr class="odd">
