@@ -114,9 +114,9 @@ The following software are used in addition to client-specific software.
 
 -   Application Camera to scan the QR code
 
-# 5 Results of Testsuite \<TS.INST: Access via Link>
+# 4 Results of Testsuite \<TS.APPF: Application Functionality>
 
-## 5.1 Results of \<TC.INST.001.F>: Access front end on local machine
+## 4.1 Results of \<TC.APPF.001>: Run server on Linux
 
 <table style="width:97%;">
 <colgroup>
@@ -134,21 +134,20 @@ The following software are used in addition to client-specific software.
 <tbody>
 <tr class="odd odd">
 <td colspan="2">ID:</td>
-<td colspan="3">&lt;TC.INST.001.F&gt;</td>
+<td colspan="3">&lt;TC.APPF.001&gt;</td>
 </tr>
 <tr class="even even">
 <td colspan="2">Name:</td>
-<td colspan="3">Access front end on local machine</td>
+<td colspan="3">Run server on Linux</td>
 </tr>
 <tr class="odd odd">
 <td colspan="2">Req. -ID:</td>
-<td colspan="3">DNG.GUI.007</td>
+<td colspan="3">FR.001</td>
 </tr>
 <tr class="even even">
 <td colspan="2">Description:</td>
-<td colspan="3"><p><em>The test case verifies the correct functionality of the hyperlink of the web application as well as the device’s configuration and internet connection. It verifies the forwarding from the project’s GitHub page. The test case verifies compatibility with relevant browsers, screen sizes and operating systems.</em></p>
-<p><em>The test case uses the test data from table TD.001 and TD.002.</em></p>
-<p><em>The test set up consists of a computer, which is connected to the internet.</em></p></td>
+<td colspan="3"><p><em>Verify that the server run successfully on Linux.</em></p>
+<p><em>The test set up consists of a computer, which has a Linux subsystem.</em></p></td>
 </tr>
 <tr class="odd odd">
 <td colspan="5">Test steps</td>
