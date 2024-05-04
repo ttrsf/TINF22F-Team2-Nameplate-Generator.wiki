@@ -193,6 +193,29 @@ The following software are used in addition to client-specific software.
 </tbody>
 </table>
 
+<table style="width: 97%">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 50%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<tbody>
+<tr class="even even">
+<td colspan="1">Tester</td>
+<td colspan="3">Thomas Ekhardt</td>
+</tr>
+<tr class="odd odd">
+<td colspan="1">Date</td>
+<td colspan="3">04.05.2024</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
 ## 4.2 Results of \<TC.APPF.002>: Run server on Windows
 
 <table style="width:97%;">
@@ -264,6 +287,29 @@ The following software are used in addition to client-specific software.
 <td colspan="2"><p>Run the following command 'node src/index.js'</p></td>
 <td>Node server should be started and listen on port 8080</td>
 <td>Node server has been started and listen on port 8080</td>
+</tr>
+</tbody>
+</table>
+
+<table style="width: 97%">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 50%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<tbody>
+<tr class="even even">
+<td colspan="1">Tester</td>
+<td colspan="3">Thomas Ekhardt</td>
+</tr>
+<tr class="odd odd">
+<td colspan="1">Date</td>
+<td colspan="3">04.05.2024</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
 </tr>
 </tbody>
 </table>
@@ -457,11 +503,11 @@ The following software are used in addition to client-specific software.
 </tr>
 <tr class="even even">
 <td colspan="1">Tester</td>
-<td colspan="3">Janin Ahlemeyer</td>
+<td colspan="3">Thomas Ekhardt</td>
 </tr>
 <tr class="odd odd">
 <td colspan="1">Date</td>
-<td colspan="3">03.05.2023</td>
+<td colspan="3">04.05.2024</td>
 </tr>
 <tr class="even even">
 <td colspan="2">Testcase Result</td>
@@ -476,5 +522,5 @@ The following software are used in addition to client-specific software.
 Since every test case passed, the criteria that denote a successful
 completion of a test phase is met. Therefore, the test phase is
 completed without suspension. The main functionality to receive a
-nameplate with a scannable QR code of any asset from an AAS-Server is
+nameplate with a scannable QR code of any asset from an REST-API with AAS-Data is
 guaranteed.
