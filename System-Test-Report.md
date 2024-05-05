@@ -715,8 +715,95 @@ The following software are used in addition to client-specific software.
 </tbody>
 </table>
 
+# 6 Results of Testsuite \<TS.QRG: QR Code Generator>
 
-# 11 Conclusion
+## 6.1 Results of \<TC.QRG.001>: QR Code Generation
+
+<table style="width:97%;">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 11%" />
+<col style="width: 18%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr class="header header">
+<th colspan="5">Test case</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd odd">
+<td colspan="2">ID:</td>
+<td colspan="3">&lt;TC.QRG.001&gt;</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Name:</td>
+<td colspan="3">QR Code Generation</td>
+</tr>
+<tr class="odd odd">
+<td colspan="2">Req. -ID:</td>
+<td colspan="3">FR.003</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Description:</td>
+<td colspan="3"><p><em>Verifying the functionality to create a QR Code from a String.</em></p>
+</tr>
+<tr class="odd odd">
+<td colspan="5">Test steps</td>
+</tr>
+<tr class="even even">
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td>
+<td>Actual result</td>
+</tr>
+<tr class="odd odd">
+<td>1</td>
+<td colspan="2">Open any browser.</td>
+<td>A browser should be open.</td>
+<td>A browser is open.</td>
+</tr>
+<tr class="even even">
+<td>2</td>
+<td colspan="2"><p>Type following link in the url textfield. 'tinf-nameplate.ddns.net/testQrCode'</p></td>
+<td>Website with QR Code should be displayed.</td>
+<td>Website with QR Code is displayed.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td colspan="2"><p>Scan QR Code with smartphone camera.</p></td>
+<td>The smartphone should scan the following text 'Test QR Code!'</td>
+<td>The smartphone has scaned the following text 'Test QR Code!'</td>
+</tr>
+</tbody>
+</table>
+
+<table style="width: 97%">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 50%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<tbody>
+<tr class="even even">
+<td colspan="1">Tester</td>
+<td colspan="3">Thomas Ekhardt</td>
+</tr>
+<tr class="odd odd">
+<td colspan="1">Date</td>
+<td colspan="3">04.05.2024</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
+
+# 7 Conclusion
 
 Since every test case passed, the criteria that denote a successful
 completion of a test phase is met. Therefore, the test phase is
