@@ -44,3 +44,6 @@ It can create nameplates for the chosen asset.
 The system has sufficient error handling.
 
 ## 3.3 Moule Context
+The nameplate generation is realized in MOD03. 
+When the user chooses to generate a nameplate with his own data the nameplate generator directly uses the JSON that is deliverd in the request.
+
