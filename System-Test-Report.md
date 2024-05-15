@@ -635,6 +635,22 @@ The following software are used in addition to client-specific software.
 </td>
 <td colspan="1">Status: 500 Internal Server Error</td>
 </tr>
+<tr class="odd odd">
+<td colspan="4"></td>
+<td></td>
+</tr>
+<tr class="even even">
+<td colspan="1">Tester</td>
+<td colspan="3">Thomas Ekhardt</td>
+</tr>
+<tr class="odd odd">
+<td colspan="1">Date</td>
+<td colspan="3">04.05.2024</td>
+</tr>
+<tr class="even even">
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
 </tbody>
 </table>
 
