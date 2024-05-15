@@ -133,6 +133,41 @@ The objective of this test plan is to thoroughly test all functions in all JavaS
 </tbody>
 </table>
 
+<table>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="1">Test data:</th>
+<th colspan="2">TD.002</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td colspan="1">Dataset</td>
+<td colspan="1">URL</td>
+<td colspan="1">Expected result</td>
+</tr>
+<tr class="even">
+<td colspan="1">01</td>
+<td colspan="1">
+?https://v3.admin-shell-io.com/?shells/d3d3LmNvbXBhbnkuY29tL2lkcy9hYXMvOTQ2MF84MDQyXzAxOTFfNDQwNw
+</td>
+<td colspan="1">Status: 200 OK</td>
+</tr>
+<tr class="odd">
+<td colspan="1">02</td>
+<td colspan="1">
+?https://v3.admin-shell-io.com/shells/d3d3LmNvbXBhbnkuY29tL2lkcy9hYXMvOTQ2MF84MDQyXzAxOTFfNDQwNw
+</td>
+<td colspan="1">Status: 500 Internal Server Error</td>
+</tr>
+</tbody>
+</table>
+
 
 ## 5. In Scope
 <table>
