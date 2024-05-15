@@ -577,13 +577,13 @@ The following software are used in addition to client-specific software.
 </tr>
 <tr class="even">
 <td>4</td>
-<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:54321/NameplateGenerateByReference<Test Data>'</td>
+<td colspan="2">Type in the URL textfield 'tinf-nameplate.ddns.net:54321/NameplateGenerateByReference"Test Data"'</td>
 <td>The URL of the REST API should be in the URL textfield.</td>
 <td>The URL of the REST API is in the URL textfield.</td>
 </tr>
 <tr class="odd">
 <td>6</td>
-<td colspan="2">Type the test data in the placeholder from the URL <Test Data></td>
+<td colspan="2">Type the test data in the placeholder from the URL "Test Data"</td>
 <td>Test data should be in the URL</td>
 <td>Test data is in the URL</td>
 </tr>
