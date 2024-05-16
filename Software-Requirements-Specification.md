@@ -35,9 +35,6 @@
         * 5.2.3 [NFR.003 Reliability](#NREQ3)
         * 5.2.4 [NFR.004 Maintainability](#NREQ4)
         * 5.2.5 [NFR.005 License](#NREQ5)
-6. [UI sketches](#uis)
-7. [Prototype](#prot)
-8. [Bug fixes](#bf)
 
 ## 1 Introduction <a name="intro"></a>
 
@@ -185,24 +182,3 @@ The requirements shall be described using a requirement number, an overview desc
 |Originator|Team|
 |Fit Criterion|The product shall published under a license approved by the Open Source Initiative and will be added to GitHub.|
 
-## 6 UI sketches <a name="uis"></a>
-
-A high fidelity prototype of the front end application has been designed using the tool Figma and can be found under the following link: [Figma Prototype](https://www.figma.com/proto/txYBDE6dJya51ZhB1Um5bT/UI_sketch?node-id=38%3A509&starting-point-node-id=38%3A509&scaling=scale-down)
-
-The current illustration on the homepage is only a placeholder and will therefore be replaced with a nameplate later on. 
-At the top of the page there is a navigation bar containing a back button. Through the back button the user can navigate to the previous page. Furthermore, the home link leads to the home page. 
-After searching for a server by clicking on the magnifying glass the user is led to an asset list where they can search for an asset. When clicking on the last row the table expands and a scrolling function is activated. This is simply for sketch purposes since the table will be generated dynamically. 
-
-## 7 Prototype <a name="prot"></a>
-
-This chapter is written based on the [User Manual](../User-Manual) in the GitHub Wiki and serves as a foundation for the implementation of the project as well as the prototype.
-As described in the previous chapter a [Figma Prototype](https://www.figma.com/proto/txYBDE6dJya51ZhB1Um5bT/UI_sketch?node-id=38%3A509&starting-point-node-id=38%3A509&scaling=scale-down) has been created for the UI concept, however, the design is an objective of the fourth semester. Therefore, the proof of concept shall mostly contain the functional aspects. 
-The application shall be a single page application, thus, the current web page is dynamically rewritten with new data so the user never switches to another page unless they click on a link to an external website. 
-The home page contains a navigation bar consisting of a back button that enables the user to return to the previous page. This is accomplished by using the "React Router" library . The library writes into the browser history, which allows for naviga-tion using the navigation buttons of the browser as well as buttons in the application itself. On the right side of the bar there shall be a home button, which directs the user to the start page and an about  button, that displays fur-ther information about the project including but not limited to license information. Lastly, there is a link to the GitHub project. Furthermore, the start page contains a search bar, where the user can enter a server address. By clicking on the button illustrated as a magnifying glass the application connects to the server with the given address. If the server with the address responds, the user shall be forwarded to a list of assets that the server contains. 
-The asset list is generated dynamically and shall therefore contain as many rows as assets exist on the server as well as one header row. If the list is too long to fit on the screen completely, a scrolling function is activated to enable the user to browse the list. Additionally, the user can search for the asset name in the search bar above the table. Next to the search bar the server address is be displayed to ensure easier navigation. 
-If the user clicks on a row, the page shall asynchronously load the information of the chosen asset as well as generate a nameplate with a QR-code. The user can click on the nameplate to view it in full screen. Furthermore, the user can click on the download buttons to download the nameplate in either SVG or PNG format to their device.
-
-
-## 8 Bug Fixes <a name="bf"></a>
-[BUG10: Images not loading properly](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/115)\
-[BUG20: Unreliable server selection and strange loading behaviour](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/123)
