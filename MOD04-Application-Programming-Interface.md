@@ -53,6 +53,21 @@ When the user chooses to generate a nameplate with a reference to an actual prod
 
 # 4 Analysis
 
+# 6 Implementation
+The concrete Implementation of the API is seperated into three parts which can be found at `SERVER/src`.
+
+## NameplateGeneration 
+The Nameplate Generation is implemented and documented in MOD03.
+
+## DataRetrival
+The DataRetrival is a improved version of the in MOD02 implemented AAS-fetcher.
+
+## API
+API.js manages all of the API-request.
+The NameplateGenerateByData route creates a nameplate by the given JSON. It directly calls the NameplateGeneration function.
+
+The NameplateGenerateByRefernce route 
+
 # 7 Module Tests
 In this section all requirements will be tested separately on their functionality.
 
