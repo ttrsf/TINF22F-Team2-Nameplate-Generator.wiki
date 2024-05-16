@@ -6,6 +6,7 @@
   - [3.1 User View](#31-user-view)
   - [3.2 Requirements](#32-requirements)
   - [3.3 Module Context](#33-module-context)
+- [Analysis](#4-analysis)
 
 # Changelog
 | Version | Date       | Author     | Comment                                         |
@@ -46,4 +47,31 @@ The system has sufficient error handling.
 ## 3.3 Moule Context
 The nameplate generation is realized in MOD03. 
 When the user chooses to generate a nameplate with his own data the nameplate generator directly uses the JSON that is deliverd in the request.
+If the format validater validates the data it returns the nameplate containing the given data.
+
+When the user chooses to generate a nameplate with a reference to an actual product on an AASX-Server he has to hand over the address of the AASX-Server and the actual Path of the product. Then the API returns a nameplate containing the data of the product from the AASX-Server
+
+# 4 Analysis
+
+# 7 Module Tests
+In this section all requirements will be tested separately on their functionality.
+
+## 7.1 Module Test Plan
+|Req. - ID|Functionality|
+|---------|-------------|
+|FR.001|Running server on Linux and Windows|
+|FR.002|Data source for nameplate generation|
+|FR.003|QR-Code generator|
+|FR.004|Nameplate generator|
+|FR.005|Error handling|
+
+## 7.2 Module Test Report 
+
+|Req. - ID|Pass / Fail|When failed: Observation|Tester|
+|:----|:----|:----|:----|
+|FR.001|PASS| |Thomas Ekhardt|
+|FR.002|PASS| |Thomas Ekhardt|
+|FR.003|PASS| |Thomas Ekhardt|
+|FR.004|PASS| |Thomas Ekhardt|
+|FR.005|PASS| |Thomas Ekhardt|
 
