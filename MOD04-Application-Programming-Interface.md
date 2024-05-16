@@ -7,11 +7,15 @@
   - [3.2 Requirements](#32-requirements)
   - [3.3 Module Context](#33-module-context)
 - [Analysis](#4-analysis)
-
+- [5 Implementation](#5-implementation)
+- [6 Module Tests](#6-module-tests)
+  - [6.1 Module Test Plan](#61-module-test-plan)
+  - [6.2 Module Test Report](#62-module-test-report)
 # Changelog
 | Version | Date       | Author     | Comment                                         |
 | ------- | ---------- | ---------- | ----------------------------------------------- |
-| 1.0     | 24.04.2024 | Tristan Kopp | Chapter 1-3 
+| 1.0     | 24.04.2024 | Tristan Kopp | Chapter 1-3 |
+| 1.1     | 16.05.2024 | Tristan Kopp| Finished Document|
 # 1 Scope
 This module provides a application programming interface (API) which delivers a generated nameplate by the information, delivered directly by the user or by a reference to a product on an AASX-server. 
 
@@ -53,7 +57,14 @@ When the user chooses to generate a nameplate with a reference to an actual prod
 
 # 4 Analysis
 
-# 6 Implementation
+The API needs to meet the following requirements according to the REST standards:
+
+- Usage of HTTP-methods
+- A client-server architecture
+- Stateless client-server communication
+- A uniform interface between components
+
+# 5 Implementation
 The concrete Implementation of the API is seperated into three parts which can be found at `SERVER/src`.
 
 ## NameplateGeneration 
@@ -68,10 +79,10 @@ The NameplateGenerateByData route creates a nameplate by the given JSON. It dire
 
 The NameplateGenerateByRefernce route 
 
-# 7 Module Tests
+# 6 Module Tests
 In this section all requirements will be tested separately on their functionality.
 
-## 7.1 Module Test Plan
+## 6.1 Module Test Plan
 |Req. - ID|Functionality|
 |---------|-------------|
 |FR.001|Running server on Linux and Windows|
@@ -80,7 +91,7 @@ In this section all requirements will be tested separately on their functionalit
 |FR.004|Nameplate generator|
 |FR.005|Error handling|
 
-## 7.2 Module Test Report 
+## 6.2 Module Test Report 
 
 |Req. - ID|Pass / Fail|When failed: Observation|Tester|
 |:----|:----|:----|:----|
