@@ -11,6 +11,7 @@
 - [6 Module Tests](#6-module-tests)
   - [6.1 Module Test Plan](#61-module-test-plan)
   - [6.2 Module Test Report](#62-module-test-report)
+- [7 Summary](#7-summary)
 # Changelog
 | Version | Date       | Author     | Comment                                         |
 | ------- | ---------- | ---------- | ----------------------------------------------- |
